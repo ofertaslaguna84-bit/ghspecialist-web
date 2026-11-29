@@ -259,6 +259,9 @@ footer .legal{font-size:13px;line-height:1.9;border-top:1px solid var(--line);pa
 .cot .ops button.on{background:var(--morado);border-color:var(--morado);color:#fff}
 .cot .dos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .cot input{font:inherit;font-size:16px;width:100%;border:1.5px solid #d9d9e3;border-radius:10px;padding:11px 12px;color:var(--ink)}
+
+.cot input.otro{margin-top:8px}
+.cot input[hidden]{display:none}
 .cot input:focus{outline:0;border-color:var(--morado)}
 .cot .ir{display:block;width:100%;margin-top:18px;font:inherit;font-size:16px;font-weight:600;background:#25D366;color:#0b3d1f;border:0;border-radius:12px;padding:14px;cursor:pointer}
 .cot .ir[disabled]{background:#e6e7ee;color:#8b8fa0;cursor:not-allowed}
@@ -545,7 +548,7 @@ const menu=document.getElementById('menu');document.getElementById('burger').onc
     <p class="ay">Elige con los botones y te llega la cotización por WhatsApp.</p>
     <div class="ops" id="cotServ"></div>
     <div id="cotMas" hidden>
-      <div class="q" id="cotQ2"></div><div class="ops" id="cotOp2"></div>
+      <div class="q" id="cotQ2"></div><div class="ops" id="cotOp2"></div><input id="cotOtro" class="otro" placeholder="Escribe para qué es" hidden>
       <div id="cotB3"><div class="q" id="cotQ3"></div><div class="ops" id="cotOp3"></div></div>
       <div class="q">¿Para cuándo?</div>
       <div class="ops" id="cotCuando"></div>
@@ -559,21 +562,24 @@ const menu=document.getElementById('menu');document.getElementById('burger').onc
 <script>
 (function(){
 var S={
- 'Capacitación de IA':{q2:'¿Para quién es?',o2:['Dirección','Administración y finanzas','Ventas','Operaciones','Toda la empresa'],q3:'¿Cuántas personas?',o3:['1 a 5','6 a 20','Más de 20']},
- 'Agente de WhatsApp':{q2:'¿Para qué lo quieres?',o2:['Ventas','Atención a clientes','Reclutamiento','Cobranza'],q3:'¿Cuántos mensajes reciben al día?',o3:['Menos de 50','50 a 200','Más de 200']},
- 'Jarvis para mi empresa':{q2:'¿Qué quieres que opere?',o2:['Inventario y compras','Ventas y cobros','Reportes para dirección','Todo el negocio'],q3:'¿Cuántas sucursales o áreas?',o3:['1','2 a 5','Más de 5']},
- 'Página con SEO y GEO':{q2:'¿Qué necesitas?',o2:['Página nueva','Ya tengo página, quiero aparecer','Tienda en línea'],q3:'¿Dónde quieres aparecer?',o3:['Mi ciudad','Mi región','Todo México']},
- 'Proyecto a la medida':{q2:'¿Qué área quieres automatizar?',o2:['Administración','Ventas','Operación','Recursos Humanos','Otra'],q3:'',o3:[]}
+ 'Capacitación de IA':{q2:'¿Para quién es?',o2:['Dirección','Administración y finanzas','Ventas','Operaciones','Toda la empresa','Otro'],q3:'¿Cuántas personas?',o3:['1 a 5','6 a 20','Más de 20']},
+ 'Agente de WhatsApp':{q2:'¿Para qué lo quieres?',o2:['Ventas','Atención a clientes','Reclutamiento','Cobranza','Dirección','Otro'],q3:'¿Cuántos mensajes reciben al día?',o3:['Menos de 50','50 a 200','Más de 200']},
+ 'Jarvis para mi empresa':{q2:'¿Qué quieres que opere?',o2:['Inventario y compras','Ventas y cobros','Reportes para dirección','Todo el negocio','Otro'],q3:'¿Cuántas sucursales o áreas?',o3:['1','2 a 5','Más de 5']},
+ 'Página con SEO y GEO':{q2:'¿Qué necesitas?',o2:['Página nueva','Ya tengo página, quiero aparecer','Tienda en línea','Otro'],q3:'¿Dónde quieres aparecer?',o3:['Mi ciudad','Mi región','Todo México']},
+ 'Proyecto a la medida':{q2:'¿Qué área quieres automatizar?',o2:['Administración','Ventas','Operación','Recursos Humanos','Dirección','Otra'],q3:'',o3:[]},
+ 'Otro':{q2:'¿Qué necesitas y para qué es?',o2:[],q3:'',o3:[]}
 };
 var cot=document.getElementById('cot'),el=function(i){return document.getElementById(i)},sel={};
-function botones(c,ops,clave){c.innerHTML='';ops.forEach(function(o){var b=document.createElement('button');b.type='button';b.textContent=o;b.onclick=function(){sel[clave]=o;[].forEach.call(c.children,function(x){x.classList.toggle('on',x===b)});if(clave==='serv')servicio(o);listo()};c.appendChild(b)})}
-function servicio(s){var d=S[s];delete sel.o2;delete sel.o3;el('cotMas').hidden=false;el('cotQ2').textContent=d.q2;botones(el('cotOp2'),d.o2,'o2');el('cotB3').hidden=!d.o3.length;el('cotQ3').textContent=d.q3;botones(el('cotOp3'),d.o3,'o3')}
-function listo(){var d=S[sel.serv];el('cotIr').disabled=!(d&&sel.o2&&(!d.o3.length||sel.o3)&&el('cotNombre').value.trim().length>1)}
+function esOtro(o){return o==='Otro'||o==='Otra'}
+function libre(){return el('cotOtro').value.trim()}
+function botones(c,ops,clave){c.innerHTML='';ops.forEach(function(o){var b=document.createElement('button');b.type='button';b.textContent=o;b.onclick=function(){sel[clave]=o;[].forEach.call(c.children,function(x){x.classList.toggle('on',x===b)});if(clave==='serv')servicio(o);if(clave==='o2'){el('cotOtro').hidden=!esOtro(o);if(esOtro(o))el('cotOtro').focus()}listo()};c.appendChild(b)})}
+function servicio(s){var d=S[s];delete sel.o2;delete sel.o3;el('cotMas').hidden=false;el('cotQ2').textContent=d.q2;botones(el('cotOp2'),d.o2,'o2');el('cotOtro').value='';el('cotOtro').hidden=!!d.o2.length;el('cotB3').hidden=!d.o3.length;el('cotQ3').textContent=d.q3;botones(el('cotOp3'),d.o3,'o3')}
+function listo(){var d=S[sel.serv];el('cotIr').disabled=!(d&&(d.o2.length?sel.o2&&(!esOtro(sel.o2)||libre().length>1):libre().length>1)&&(!d.o3.length||sel.o3)&&el('cotNombre').value.trim().length>1)}
 function abrir(s){cot.classList.add('on');document.body.style.overflow='hidden';if(s&&S[s]){sel.serv=s;[].forEach.call(el('cotServ').children,function(x){x.classList.toggle('on',x.textContent===s)});servicio(s);listo()}}
 function cerrar(){cot.classList.remove('on');document.body.style.overflow=''}
 botones(el('cotServ'),Object.keys(S),'serv');botones(el('cotCuando'),['Lo antes posible','En 1 a 3 meses','Solo estoy viendo'],'cuando');
-el('cotNombre').oninput=listo;
-el('cotIr').onclick=function(){var d=S[sel.serv],m=['Hola Pedro, quiero cotizar: '+sel.serv+'.',d.q2+' '+sel.o2+'.'];if(d.o3.length)m.push(d.q3+' '+sel.o3+'.');if(sel.cuando)m.push('¿Para cuándo? '+sel.cuando+'.');m.push('Soy '+el('cotNombre').value.trim()+(el('cotEmpresa').value.trim()?', de '+el('cotEmpresa').value.trim():'')+'.');window.open('https://wa.me/528712638082?text='+encodeURIComponent(m.join('\n')),'_blank','noopener')};
+el('cotNombre').oninput=listo;el('cotOtro').oninput=listo;
+el('cotIr').onclick=function(){var d=S[sel.serv],m=['Hola Pedro, quiero cotizar: '+sel.serv+'.',d.q2+' '+(!d.o2.length||esOtro(sel.o2)?libre():sel.o2)+'.'];if(d.o3.length)m.push(d.q3+' '+sel.o3+'.');if(sel.cuando)m.push('¿Para cuándo? '+sel.cuando+'.');m.push('Soy '+el('cotNombre').value.trim()+(el('cotEmpresa').value.trim()?', de '+el('cotEmpresa').value.trim():'')+'.');window.open('https://wa.me/528712638082?text='+encodeURIComponent(m.join('\n')),'_blank','noopener')};
 document.addEventListener('click',function(e){var a=e.target.closest('[data-cotizar]');if(a){e.preventDefault();abrir(a.getAttribute('data-cotizar'))}else if(e.target===cot||e.target.closest('[data-cerrar]'))cerrar()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar()});
 if(location.hash==='#cotizar')abrir();
