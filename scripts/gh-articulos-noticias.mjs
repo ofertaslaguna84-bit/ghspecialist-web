@@ -18,7 +18,7 @@ export const ARTICULOS_NOTICIAS = [
     ogDescription:
       'La IA de Anthropic habría encontrado una debilidad en el cifrado del futuro. Tu banca y tu correo siguen seguros hoy; lo que cambia es la velocidad con la que la IA encuentra fallas.',
     categoria: 'Ciberseguridad con IA',
-    readTime: 5,
+    readTime: 6,
     hero: HERO,
     ctaTitle: CTA_TITLE,
     ctaText: CTA_TEXT,
@@ -60,6 +60,17 @@ export const ARTICULOS_NOTICIAS = [
   <li><strong>Pon vigilancia continua.</strong> Una revisión al año ya no alcanza cuando las fallas se encuentran con IA en horas.</li>
 </ol>
 
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>Son las dos normas internacionales que ordenan justo lo que esta noticia deja al descubierto.</p>
+
+<ul>
+  <li><strong>ISO 27001</strong> es la norma del sistema de gestión de seguridad de la información: qué información tienes, quién puede verla, cómo se protege y qué se hace cuando algo falla.</li>
+  <li><strong>ISO/IEC 42001</strong> es la norma del sistema de gestión de inteligencia artificial: evaluar riesgos e impacto de cada uso de IA, controlar los datos que toca y dejar responsables definidos.</li>
+</ul>
+
+<p>Una empresa que trabaja con ese criterio no depende de enterarse por las noticias: ya tiene inventario, responsables y un proceso para reaccionar. Y cada vez más clientes grandes, aseguradoras y licitaciones lo piden a sus proveedores antes de firmar.</p>
+
 <h2>Cómo lo resolvemos en GH Specialist</h2>
 
 <p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> es nuestro servicio de ciberseguridad con IA. Agentes que revisan todos los días lo que tu empresa tiene expuesto, con accesos de solo lectura, y un reporte mensual que una persona revisa contigo: una hoja para Dirección en español llano y una hoja técnica para tu equipo de TI o tu proveedor.</p>
@@ -88,7 +99,7 @@ export const ARTICULOS_NOTICIAS = [
     ogDescription:
       'Si la empresa de IA más cuidadosa del mundo encontró 18,000 fallos en casa usando IA, ¿cuántos tiene la tuya que nadie ha buscado?',
     categoria: 'Ciberseguridad con IA',
-    readTime: 5,
+    readTime: 6,
     hero: HERO,
     ctaTitle: CTA_TITLE,
     ctaText: CTA_TEXT,
@@ -126,6 +137,17 @@ export const ARTICULOS_NOTICIAS = [
   <li><strong>Deja vigilancia permanente.</strong> Los 18,000 fallos de Anthropic no aparecieron en una auditoría anual, sino con IA revisando de forma continua. Lo que se revisa una vez al año se entera tarde.</li>
   <li><strong>Pon reglas antes de meter IA a tu operación.</strong> Qué datos puede ver, quién responde por cada proceso, qué pasa si se equivoca. Implementar IA sin eso es abrir puertas nuevas sin cerradura.</li>
 </ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>Son las dos normas internacionales que ordenan justo lo que esta noticia deja al descubierto.</p>
+
+<ul>
+  <li><strong>ISO 27001</strong> es la norma del sistema de gestión de seguridad de la información: qué información tienes, quién puede verla, cómo se protege y qué se hace cuando algo falla.</li>
+  <li><strong>ISO/IEC 42001</strong> es la norma del sistema de gestión de inteligencia artificial: evaluar riesgos e impacto de cada uso de IA, controlar los datos que toca y dejar responsables definidos.</li>
+</ul>
+
+<p>Una empresa que trabaja con ese criterio no depende de enterarse por las noticias: ya tiene inventario, responsables y un proceso para reaccionar. Y cada vez más clientes grandes, aseguradoras y licitaciones lo piden a sus proveedores antes de firmar.</p>
 
 <h2>Cómo lo hacemos en GH Specialist</h2>
 
