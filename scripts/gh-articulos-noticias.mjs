@@ -388,4 +388,91 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+
+  {
+    slug: 'canada-ciberataque-gobierno-robo-datos-ia-que-revisar-empresa',
+    title: 'Canadá confirma ciberataque; sospechan uso de IA',
+    h1: 'Canadá confirma un ciberataque con robo de datos a su gobierno y sospecha que se hizo con IA',
+    description:
+      'El gobierno de Canadá confirmó el 1 de diciembre de 2026 un ciberataque con robo de datos y sospecha de herramientas de IA. Qué revisar hoy en tu empresa.',
+    ogTitle: 'Canadá confirma un ciberataque con robo de datos a su gobierno y sospecha que se hizo con IA',
+    ogDescription:
+      'Afectó a Exteriores y a Defensa, tumbó varios portales y pasaron días entre la intrusión y el aviso público. La lección para una empresa mexicana.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'ia-google-anthropic-falla-18-anos-arranque-servidores.html', titulo: 'IA de Google y Anthropic halla falla de 18 años', desc: 'Por qué el parche tarda meses en llegar a tus servidores.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+      { slug: 'anthropic-retrasa-modelo-18000-fallos-seguridad-empresas.html', titulo: 'Anthropic frena su modelo y corrige 18,000 fallos', desc: 'La lección de seguridad para una empresa mexicana.' },
+    ],
+    contenido: `
+<p>El gobierno de Canadá confirmó este martes 1 de diciembre de 2026 que <strong>un ciberataque contra sus redes terminó en robo de datos</strong>. El primer ministro Mark Carney lo dijo así: "Hay algunos datos comprometidos". Su canciller señaló que la actividad parecía venir de atacantes que usaron herramientas con inteligencia artificial.</p>
+
+<p>No es una empresa chica ni un sistema olvidado: es un gobierno del G7, con centro nacional de ciberseguridad, y aun así tuvo que apagar portales y avisar a los afectados. Vale la pena ver qué pasó y qué le deja a una empresa mexicana.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>La intrusión:</strong> el ministerio de Exteriores detectó el 25 de noviembre una intrusión en su sistema de permisos de exportación, que Infobae y EFE identifican como NEXCOL. El sistema se desconectó y volvió a operar el sábado.</li>
+  <li><strong>El aviso:</strong> el lunes 30 de noviembre por la noche, el gobierno informó de actividad no autorizada en sus redes "durante las últimas semanas", según AP.</li>
+  <li><strong>La confirmación:</strong> el martes 1 de diciembre, el ministro de Defensa, David McGuinty, confirmó que hubo robo de datos, que su ministerio está entre los afectados y que se está notificando a las personas involucradas.</li>
+  <li><strong>Los portales:</strong> varios sitios del gobierno se suspendieron temporalmente, entre ellos el de reclutamiento militar. El gobierno advirtió que algunos podrían quedar fuera de línea mientras se instalaban parches.</li>
+  <li><strong>La IA:</strong> la canciller Anita Anand dijo que la actividad "parecía estar relacionada con atacantes que utilizaban herramientas habilitadas por IA", de acuerdo con AP. Carney agregó que este tipo de amenaza "no hará más que aumentar debido a los avances en la IA".</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe</strong> que hubo datos sustraídos y que afectó al menos a Exteriores y a Defensa.</li>
+  <li><strong>Se reporta, sin detalle oficial,</strong> que fueron al menos 125 mil archivos. EFE atribuye la cifra a estimaciones citadas por la cadena CBC, y CTV News la lleva en su titular; las autoridades no han dicho qué documentos son.</li>
+  <li><strong>No está confirmado</strong> el uso de IA: es lo que "parecía" según la canciller. Ninguna fuente nombra una herramienta o un modelo.</li>
+  <li><strong>No se sabe</strong> quién atacó, qué información se llevó, a cuántas personas afecta ni cómo entraron. McGuinty no precisó si se robaron datos de quienes pidieron entrar al ejército.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Pasaron días entre la intrusión y el aviso.</strong> Se detectó el 25 de noviembre y se hizo público el 30. En una empresa sin vigilancia diaria ese tiempo suele ser mucho más largo, y muchas veces quien avisa es el cliente o el banco.</li>
+  <li><strong>La IA le permite al atacante repetir el mismo ataque contra muchos.</strong> El Centro Canadiense para la Ciberseguridad lo explicó así: las herramientas automatizadas con IA permiten repetir etapas de un ataque contra muchos objetivos. Ya no hace falta ser un blanco importante para que te toque.</li>
+  <li><strong>Lo que cayó fue un sistema de trámites.</strong> Un portal de permisos y uno de reclutamiento, con datos de personas y de empresas. Tu equivalente es el portal de clientes, el de proveedores, la bolsa de trabajo o el CRM.</li>
+  <li><strong>Apagar el servicio fue parte de la respuesta.</strong> Si mañana tuvieras que apagar tu sistema de pedidos o de facturación tres días, ¿cómo operas?</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de lo que tu empresa tiene expuesto a internet:</strong> sitio, portales, correo, accesos remotos, CRM y formularios. Lo que no está en la lista nadie lo vigila.</li>
+  <li><strong>Revisa quién tiene acceso</strong> a cada sistema y quita las cuentas de quien ya no trabaja ahí.</li>
+  <li><strong>Activa la verificación en dos pasos</strong> en correo, banca, CRM y paneles de administración.</li>
+  <li><strong>Confirma que los parches pendientes tienen fecha</strong> y responsable, empezando por lo que da a internet.</li>
+  <li><strong>Escribe en una hoja qué harías si tienes que apagar un sistema:</strong> quién decide, a quién se avisa y cómo se sigue trabajando mientras tanto.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 ordena justo lo que este caso puso a prueba: inventario de activos, control de accesos, registro y revisión de eventos, y un plan de respuesta a incidentes que diga quién avisa a quién y en cuánto tiempo. Con eso, un incidente se detecta antes y se contiene sin improvisar.</p>
+
+<p>ISO/IEC 42001 atiende el otro lado: la IA que ya usa tu propia empresa. Con qué datos trabaja, quién la supervisa y qué puede hacer por su cuenta. Si los atacantes ya la usan, conviene que tu operación la use con reglas. En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> es nuestro servicio de ciberseguridad con IA. Agentes que revisan todos los días lo que tu empresa tiene expuesto, con accesos de solo lectura, y un reporte mensual que una persona revisa contigo: una hoja para Dirección en español llano y una hoja técnica para tu equipo de TI o tu proveedor.</p>
+
+<p>Es vigilancia, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD, con el mismo precio en México y en Estados Unidos.</p>
+
+<p>Además, los procesos de IA que implementamos en cada departamento se diseñan con criterio de ISO/IEC 42001 e ISO 27001: evaluación de riesgos, control de datos y responsables definidos. Si quieres saber cómo se vería en tu operación, empieza por <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a>.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.proceso.com.mx/internacional/2026/12/1/canada-confirma-ciberataque-y-robo-de-datos-en-sitios-gubernamentales-384656.html" target="_blank" rel="noopener">Proceso (AP): Canadá confirma ciberataque y robo de datos en sitios gubernamentales</a></li>
+  <li><a href="https://www.infobae.com/america/mundo/2026/12/01/carney-confirma-que-el-ciberataque-a-canada-comprometio-datos-gubernamentales-y-advierte-sobre-la-ia/" target="_blank" rel="noopener">Infobae: Carney confirma que el ciberataque comprometió datos gubernamentales</a></li>
+  <li><a href="https://www.informador.mx/internacional/ciberataque-a-canada-roba-125-mil-archivos-gubernamentales-con-posible-uso-de-ia-20261201-0122.html" target="_blank" rel="noopener">El Informador (EFE): al menos 125 mil archivos, con posible uso de IA</a></li>
+  <li><a href="https://ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks" target="_blank" rel="noopener">CTV News: Carney says data was compromised in unauthorized cyber activity on government networks</a></li>
+</ul>
+`,
+  },
 ];
