@@ -59,7 +59,7 @@ img{display:block}
 .wrap{max-width:1500px;margin:0 auto;padding:0 28px}
 h1,h2,h3{font-weight:300;letter-spacing:-.005em}
 /* ─── GRABOVOI TOP BAR ─── */
-.grabovoi-bar{background:linear-gradient(90deg,#4C1D95,#6D28D9,#8B5CF6,#6D28D9,#4C1D95);position:fixed;top:0;left:0;right:0;width:100%;max-width:100%;z-index:700;box-sizing:border-box;height:calc(var(--grab-strip) + var(--safe-top));padding-top:var(--safe-top);padding-left:max(12px,var(--safe-left));padding-right:max(12px,var(--safe-right));overflow:hidden;overflow-x:clip;display:flex;align-items:center;min-width:0}
+.grabovoi-bar{background:linear-gradient(90deg,#3B1580,#4C1D95,#3B1580);position:fixed;top:0;left:0;right:0;width:100%;max-width:100%;z-index:700;box-sizing:border-box;height:calc(var(--grab-strip) + var(--safe-top));padding-top:var(--safe-top);padding-left:max(12px,var(--safe-left));padding-right:max(12px,var(--safe-right));overflow:hidden;overflow-x:clip;display:flex;align-items:center;min-width:0}
 .grabovoi-scroll{flex:1;min-width:0;width:100%;overflow:hidden;overflow-x:clip;height:100%}
 .grabovoi-track{display:flex;gap:0;animation:grabScroll 50s linear infinite;width:max-content;align-items:center;height:100%}
 @keyframes grabScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
@@ -250,9 +250,9 @@ footer .legal{font-size:13px;line-height:1.9;border-top:1px solid var(--line);pa
 
 /* Cotizador (28 nov 2026): arma el mensaje y abre WhatsApp; sin servidor. */
 .btn-ghost{border-radius:999px}
-.btn-cot{position:relative;overflow:hidden;border:0;padding:17px 40px;font-size:12px;color:#fff;text-shadow:none;background:linear-gradient(135deg,var(--morado),#a855f7);box-shadow:0 10px 30px rgba(124,58,237,.55),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -3px 0 rgba(0,0,0,.18);transition:transform .25s ease,box-shadow .25s ease;animation:cotPulso 2.6s ease-in-out infinite}
+.btn-cot{position:relative;overflow:hidden;border:0;padding:17px 40px;font-size:12px;color:#fff;text-shadow:none;background:linear-gradient(135deg,#4C1D95,#6D28D9);box-shadow:0 10px 30px rgba(76,29,149,.55),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -3px 0 rgba(0,0,0,.18);transition:transform .25s ease,box-shadow .25s ease;animation:cotPulso 2.6s ease-in-out infinite}
 .btn-cot::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:cotBrillo 3.2s ease-in-out infinite}
-.btn-cot:hover{background:linear-gradient(135deg,#a855f7,var(--morado));color:#fff;transform:translateY(-2px) scale(1.03);box-shadow:0 16px 38px rgba(124,58,237,.7),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.18)}
+.btn-cot:hover{background:linear-gradient(135deg,#6D28D9,#4C1D95);color:#fff;transform:translateY(-2px) scale(1.03);box-shadow:0 16px 38px rgba(124,58,237,.7),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.18)}
 .btn-cot:active{transform:translateY(1px) scale(.99)}
 @keyframes cotBrillo{0%,55%{left:-70%}100%{left:130%}}
 @keyframes cotPulso{0%,100%{box-shadow:0 10px 30px rgba(124,58,237,.55),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -3px 0 rgba(0,0,0,.18)}50%{box-shadow:0 10px 30px rgba(124,58,237,.55),0 0 0 9px rgba(168,85,247,.16),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -3px 0 rgba(0,0,0,.18)}}
