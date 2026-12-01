@@ -49,4 +49,14 @@ jobs:
 
       - name: Publicar en GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # GitHub a veces no encuentra el paquete recién subido (30 nov 2026): esperar y reintentar una vez.
+      - name: Esperar antes de reintentar
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Publicar en GitHub Pages (segundo intento)
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
