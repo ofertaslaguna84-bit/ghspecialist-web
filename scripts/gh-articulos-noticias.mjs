@@ -302,4 +302,90 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+
+  {
+    slug: 'ia-google-anthropic-falla-18-anos-arranque-servidores',
+    title: 'IA de Google y Anthropic halla falla de 18 años',
+    h1: 'La IA de Google y Anthropic encontró una falla de 18 años en el arranque de los servidores',
+    description:
+      'Modelos de IA de Google y Anthropic hallaron por separado una falla crítica de 18 años en el arranque por red de servidores. Qué revisar hoy en tu empresa.',
+    ogTitle: 'La IA de Google y Anthropic encontró una falla de 18 años en el arranque de los servidores',
+    ogDescription:
+      'CVE-2026-97631 permite ejecutar código antes de que cargue el sistema operativo. El parche existe, pero el firmware tarda meses en llegar a cada servidor.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'anthropic-retrasa-modelo-18000-fallos-seguridad-empresas.html', titulo: 'Anthropic frena su modelo y corrige 18,000 fallos', desc: 'La lección de seguridad para una empresa mexicana.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+      { slug: 'anthropic-cifrado-poscuantico-que-hacer-en-tu-empresa.html', titulo: 'Cifrado poscuántico: qué hacer en tu empresa', desc: 'Lo que cambia y por dónde empezar.' },
+    ],
+    contenido: `
+<p>Modelos de inteligencia artificial de Google y de Anthropic encontraron, cada uno por su lado, <strong>una falla crítica que llevaba 18 años en el código con el que arrancan la mayoría de los servidores</strong>. Las dos empresas publicaron sus relatos la semana pasada y este lunes 30 de noviembre, y The Hacker News lo reportó el 1 de diciembre de 2026.</p>
+
+<p>La falla ya tiene corrección. El problema es otro: el arreglo tarda meses en llegar a cada equipo, y mientras tanto la misma IA que la encontró está al alcance de quien quiera buscarla.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>La falla:</strong> se registró como CVE-2026-97631 y está en EDK II, el código abierto que la mayoría de los fabricantes usa para construir el firmware UEFI, lo primero que corre cuando se enciende una computadora. TianoCore, el proyecto que lo mantiene, la calificó con 9.5 de 10.</li>
+  <li><strong>Dónde está:</strong> en el arranque por red (PXE), la función con la que una empresa instala o reinstala el sistema de muchos servidores a la vez.</li>
+  <li><strong>Qué permite:</strong> un atacante que alcance la máquina por la red mientras arranca puede ejecutar código antes de que cargue el sistema operativo. No necesita contraseña. En pruebas de laboratorio, el equipo de Google logró arrancar un sistema sin firma con Secure Boot encendido.</li>
+  <li><strong>Quién la encontró:</strong> el equipo de seguridad de firmware de Google, en mayo, con un proceso de revisión montado sobre sus modelos Gemini. Anthropic dice que un modelo interno de investigación, aún no publicado, la halló a principios de septiembre trabajando solo con el código, y que además propuso el arreglo, las pruebas y las reglas de detección. Un tercer equipo, de un fabricante de chips que no se nombró, también la encontró por su cuenta.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe</strong> que el arreglo se integró a EDK II el 15 de octubre y que HPE y Supermicro ya publicaron versiones corregidas de BIOS para varios de sus modelos. En Supermicro, muchas tarjetas antiguas solo reciben el firmware bajo pedido.</li>
+  <li><strong>Se sabe</strong> que no afecta igual a todos: según Red Hat, los equipos que arrancan desde su disco local y los que ya están encendidos no quedan expuestos por esta vía. El resultado seguro del ataque es que la máquina se cuelgue al arrancar; ejecutar código exige conocer la versión exacta del firmware.</li>
+  <li><strong>No se reporta</strong> en estas fuentes ningún ataque real que la haya usado.</li>
+  <li><strong>No se sabe</strong> cuándo quedará corregida en todos los equipos. Anthropic estima, con base en casos anteriores, que un arreglo crítico de firmware tarda de 6 a 12 meses o más en llegar a las máquinas instaladas.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<p>Si tu empresa tiene servidores propios, en un site o en un rack de oficina, o tu proveedor de sistemas instala equipos por red, esta falla te toca directo. Y aunque no los tengas, la lección es la misma para cualquiera:</p>
+
+<ul>
+  <li><strong>Actualizar Windows o Linux no actualiza el BIOS.</strong> El firmware se instala aparte, modelo por modelo, y casi nadie lleva ese control.</li>
+  <li><strong>La IA ya encuentra en semanas lo que nadie vio en 18 años.</strong> Tres equipos distintos dieron con la misma falla en pocos meses. Lo que encuentra un defensor lo puede encontrar un atacante.</li>
+  <li><strong>El tiempo entre "existe el parche" y "está instalado" es el riesgo.</strong> Ahí es donde una empresa sin inventario se queda expuesta sin saberlo.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de tus servidores</strong> con marca, modelo y versión de BIOS. Si no existe esa lista, ese es el primer hallazgo.</li>
+  <li><strong>Pregunta a tu proveedor o a tu área de TI</strong> si ya está disponible el BIOS corregido para cada modelo y cuándo se instala.</li>
+  <li><strong>Apaga el arranque por red (PXE)</strong> en los equipos que no lo usan.</li>
+  <li><strong>Aísla la red de instalación de equipos</strong> del resto de la oficina y de internet.</li>
+  <li><strong>Pide filtrar los mensajes ICMP de tamaño excesivo</strong> hacia esas redes, sin bloquear todo ICMP, como recomienda el ingeniero de Google que firmó el análisis.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 pide justo lo que aquí hace falta: un inventario de activos, un responsable por cada uno y un proceso para aplicar parches con fecha. Una empresa que trabaja así no se entera por las noticias; revisa su lista y sabe en una tarde qué equipos le faltan.</p>
+
+<p>ISO/IEC 42001 cubre la otra mitad: cómo se usa la IA dentro de la empresa, con qué datos y bajo qué controles. La misma tecnología que encontró esta falla ya trabaja en tu operación; conviene que lo haga con reglas. En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> es nuestro servicio de ciberseguridad con IA. Agentes que revisan todos los días lo que tu empresa tiene expuesto, con accesos de solo lectura, y un reporte mensual que una persona revisa contigo: una hoja para Dirección en español llano y una hoja técnica para tu equipo de TI o tu proveedor.</p>
+
+<p>Es vigilancia, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD, con el mismo precio en México y en Estados Unidos.</p>
+
+<p>Además, los procesos de IA que implementamos en cada departamento se diseñan con criterio de ISO/IEC 42001 e ISO 27001: evaluación de riesgos, control de datos y responsables definidos. Si quieres saber cómo se vería en tu operación, empieza por <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a>.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html" target="_blank" rel="noopener">The Hacker News: Google and Anthropic AI found an 18-year-old UEFI flaw that can bypass Secure Boot</a></li>
+  <li><a href="https://www.anthropic.com/research/server-firmware-vulnerability" target="_blank" rel="noopener">Anthropic: relato de investigación sobre la vulnerabilidad en firmware de servidores</a></li>
+  <li><a href="https://security.googlecloudcommunity.com/community-blog-42/pxecute-cve-2026-97631-eighteen-years-in-plain-sight-and-the-new-reality-of-firmware-embargoes-8595" target="_blank" rel="noopener">Google Cloud Security: análisis técnico de CVE-2026-97631</a></li>
+</ul>
+`,
+  },
 ];
