@@ -257,6 +257,13 @@ footer .legal{font-size:13px;line-height:1.9;border-top:1px solid var(--line);pa
 @keyframes cotBrillo{0%,55%{left:-70%}100%{left:130%}}
 @keyframes cotPulso{0%,100%{box-shadow:0 10px 30px rgba(124,58,237,.55),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -3px 0 rgba(0,0,0,.18)}50%{box-shadow:0 10px 30px rgba(124,58,237,.55),0 0 0 9px rgba(168,85,247,.16),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -3px 0 rgba(0,0,0,.18)}}
 @media (prefers-reduced-motion:reduce){.btn-cot,.btn-cot::after{animation:none}}
+.btn-wa{position:relative;overflow:hidden;border:0;padding:17px 40px;font-size:12px;color:#fff;text-shadow:none;background:linear-gradient(135deg,#1fb955,#25d366);box-shadow:0 10px 30px rgba(37,211,102,.5),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.16);transition:transform .25s ease,box-shadow .25s ease}
+.btn-wa::after,.wa::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:cotBrillo 3.2s ease-in-out infinite;animation-delay:1.2s}
+.btn-wa:hover{background:linear-gradient(135deg,#25d366,#1fb955);color:#fff;transform:translateY(-2px) scale(1.03);box-shadow:0 16px 38px rgba(37,211,102,.7),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.16)}
+.wa{overflow:hidden;background:linear-gradient(135deg,#1fb955,#2ee07a);box-shadow:0 8px 24px rgba(37,211,102,.55),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.14);animation:waPulso 2.6s ease-in-out infinite;transition:transform .25s ease}
+.wa:hover{transform:scale(1.08)}
+@keyframes waPulso{0%,100%{box-shadow:0 8px 24px rgba(37,211,102,.55),0 0 0 0 rgba(37,211,102,.45),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.14)}60%{box-shadow:0 8px 24px rgba(37,211,102,.55),0 0 0 14px rgba(37,211,102,0),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.14)}}
+@media (prefers-reduced-motion:reduce){.btn-wa::after,.wa::after,.wa{animation:none}}
 .sello-iso{display:block;margin-top:14px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.92);font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4)}
 .cot{position:fixed;inset:0;z-index:900;display:none;align-items:center;justify-content:center;background:rgba(18,16,43,.78);padding:16px}
 .cot.on{display:flex}
@@ -514,7 +521,7 @@ footer .legal{font-size:13px;line-height:1.9;border-top:1px solid var(--line);pa
   <h2>Primero validamos que el proyecto encaje.</h2>
   <p id="precios">Los proyectos de implementación arrancan desde $12,000 + IVA (chatbot IA para WhatsApp) y escalan según alcance; capacitación desde $30,000 + IVA. Cuéntanos tu operación y en 20 minutos te decimos si podemos ayudarte.</p>
   <a class="btn-ghost btn-cot" href="#cotizar" data-cotizar>Quiero cotizar</a>
-  <a class="btn-ghost" href="https://wa.me/528712638082" style="margin-left:10px">Hablar por WhatsApp</a>
+  <a class="btn-ghost btn-wa" href="https://wa.me/528712638082" style="margin-left:10px">Hablar por WhatsApp</a>
 </section>
 
 <footer>
