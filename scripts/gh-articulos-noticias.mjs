@@ -165,4 +165,141 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+
+  {
+    slug: 'mitad-empresas-grandes-mexico-usa-ia-banxico',
+    title: 'La mitad de las empresas grandes de México ya usa IA',
+    h1: 'La mitad de las empresas grandes de México ya usa IA: lo que dice Banxico',
+    description:
+      'Banxico reporta que 48.5% de las empresas con más de 100 trabajadores ya usa IA, el doble que hace nueve meses. Qué significa y cómo no quedarte en el uso básico.',
+    ogTitle: 'La mitad de las empresas grandes de México ya usa IA: lo que dice Banxico',
+    ogDescription:
+      'El uso de IA en empresas grandes se duplicó en nueve meses. La mayoría la usa para lo básico y casi la mitad no sabe medir si le deja dinero.',
+    categoria: 'IA en empresas',
+    readTime: 5,
+    hero: 'card-capacitacion.webp',
+    ctaTitle: '¿Tu empresa ya usa IA, pero no sabes cuánto te deja?',
+    ctaText: 'En 20 minutos revisamos qué procesos tienes hoy y cuál conviene rediseñar primero para bajar costos y tiempos. Sin costo.',
+    relacionados: [
+      { slug: 'pymes-mexico-47-usa-ia-solo-11-avanzado.html', titulo: '47% de las PyMEs usa IA y solo 11% la aprovecha', desc: 'La brecha entre usar una herramienta y rediseñar un proceso.' },
+      { slug: 'casos-reales-ia-empresas-mexicanas.html', titulo: 'Casos reales de IA en empresas mexicanas', desc: 'Siete resultados medidos, con cifras.' },
+      { slug: '../servicios/capacitaciones-ia-empresas.html', titulo: 'Consultoría de IA para empresas', desc: 'Procesos nuevos con IA en cada departamento, con precio fijo.' },
+    ],
+    contenido: `
+<p>El Banco de México publicó en su Reporte sobre las Economías Regionales un dato que cambia la conversación: <strong>48.5% de las empresas mexicanas con más de 100 trabajadores ya usa inteligencia artificial</strong> (junio de 2026). En septiembre de 2025 eran 24.3%. En nueve meses, el doble.</p>
+
+<p>Banxico aclara que las preguntas de los dos levantamientos no son idénticas, así que hay que leerlo como tendencia y no como medición exacta. Aun así, la dirección es clara: la IA dejó de ser un piloto.</p>
+
+<h2>Los números que importan</h2>
+
+<ul>
+  <li><strong>48.5%</strong> de las empresas grandes usa IA hoy, y <strong>64.8%</strong> espera usarla en los próximos tres años.</li>
+  <li><strong>Depende del tamaño, no de la ciudad.</strong> En empresas de más de 1,000 trabajadores la adopción llega a 69.9%; en las de 101 a 250, a 43.7%. Entre regiones casi no hay diferencia: norte 45.8%, centro 51.2%.</li>
+  <li><strong>Para qué la usan.</strong> Contenido visual, procesamiento de datos y generación de texto. En manufactura domina el procesamiento de datos.</li>
+</ul>
+
+<h2>El problema: casi todos se quedan en lo básico</h2>
+
+<p>Usarla no es lo mismo que sacarle dinero. Un estudio de Strand Partners para Amazon Web Services encontró que, entre las empresas mexicanas que ya usan IA, <strong>63% sigue en un nivel básico</strong>, 24% en intermedio y solo 13% en avanzado. Y otro dato del mismo estudio, reportado por Expansión: 46% no tiene una forma confiable de medir el retorno de lo que invierte.</p>
+
+<p>Traducido: la mayoría compró licencias y le dijo a su gente "úsenla". Alguien redacta correos más rápido, alguien resume un PDF. El proceso sigue igual, el costo sigue igual y nadie puede decir cuánto se ahorró.</p>
+
+<h2>Cómo se ve cuando sí deja dinero</h2>
+
+<p>La diferencia está en rediseñar el proceso completo, no en darle una herramienta a cada persona. Tres ejemplos de empresas con las que trabajamos:</p>
+
+<ul>
+  <li>Una desarrolladora de vivienda donde un agente lee los archivos de cada departamento y arma el tablero de dirección: detectó <strong>$4 millones de pesos al año</strong> de ahorro en un solo departamento.</li>
+  <li>Una distribuidora farmacéutica que cotizaba requerimientos en días y hoy lo hace en <strong>15 minutos</strong>, conectada a sus proveedores.</li>
+  <li>Reclutamiento de obra por WhatsApp: <strong>más de 8,000 contratistas</strong> calificados en dos semanas.</li>
+</ul>
+
+<p>En los tres casos hay un número antes y un número después. Eso es lo que le falta al 46% que no sabe medir.</p>
+
+<h2>Y que crezca con orden: ISO/IEC 42001 e ISO 27001</h2>
+
+<p>Cuando la IA entra a todos los departamentos, también entran riesgos: datos de clientes en herramientas que nadie autorizó, decisiones que nadie revisa. ISO/IEC 42001 (gestión de inteligencia artificial) e ISO 27001 (seguridad de la información) son las dos normas que ordenan eso: qué datos toca cada uso de IA, quién responde y qué pasa si falla. Cada vez más clientes grandes lo piden a sus proveedores.</p>
+
+<h2>Qué hacemos en GH Specialist</h2>
+
+<p>Desarrollamos e implementamos procesos nuevos con IA dentro de tu empresa, sobre tus archivos y tu operación real. No es solo una capacitación: es una consultoría para bajar costos, bajar tiempos y subir la utilidad, con criterio de ISO/IEC 42001 e ISO 27001, y tu equipo se queda sabiendo operar lo que se implementó. Puedes ver el programa en <a href="../servicios/capacitaciones-ia-empresas.html">consultoría de IA para empresas</a>.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://ecosistemastartup.com/mexico-485-de-empresas-grandes-ya-usa-ia-segun-banxico/" target="_blank" rel="noopener">Ecosistema Startup: 48.5% de empresas grandes ya usa IA, según Banxico</a></li>
+  <li><a href="https://www.xataka.com.mx/robotica-e-ia/mexico-tiene-2-5-millones-empresas-usando-ia-problema-que-mayoria-solo-usa-para-basico" target="_blank" rel="noopener">Xataka México: casi la mitad de las empresas ya usa IA, la mayoría para lo básico</a></li>
+  <li><a href="https://expansion.mx/tecnologia/2026/08/18/empresas-usan-ia-pero-no-sabe-medir-ganancias-amazon" target="_blank" rel="noopener">Expansión: las empresas usan IA, pero no saben medir sus ganancias</a></li>
+</ul>
+`,
+  },
+
+  {
+    slug: 'pymes-mexico-47-usa-ia-solo-11-avanzado',
+    title: '47% de las PyMEs en México usa IA; solo 11% la aprovecha',
+    h1: '47% de las PyMEs en México usa IA y solo 11% la aprovecha de verdad',
+    description:
+      'Casi la mitad de las PyMEs mexicanas ya usa IA, pero solo 11% llega a un nivel avanzado. Dónde está la brecha y cuál es la primera tarea que conviene delegar.',
+    ogTitle: '47% de las PyMEs en México usa IA y solo 11% la aprovecha de verdad',
+    ogDescription:
+      'El freno no es la tecnología: 45.5% de las empresas que no usan IA no sabe cómo implementarla. Por dónde empezar sin contratar un área de sistemas.',
+    categoria: 'IA en empresas',
+    readTime: 5,
+    hero: 'card-cotizador.webp',
+    ctaTitle: '¿Cuál sería la primera tarea que le delegarías a un agente?',
+    ctaText: 'Cuéntanos tu operación y en 20 minutos te decimos por dónde empezar y cuánto cuesta. Sin costo.',
+    relacionados: [
+      { slug: 'mitad-empresas-grandes-mexico-usa-ia-banxico.html', titulo: 'La mitad de las empresas grandes ya usa IA', desc: 'Lo que dice Banxico y por qué casi todas se quedan en lo básico.' },
+      { slug: 'casos-reales-ia-empresas-mexicanas.html', titulo: 'Casos reales de IA en empresas mexicanas', desc: 'Siete resultados medidos, con cifras.' },
+      { slug: 'anthropic-retrasa-modelo-18000-fallos-seguridad-empresas.html', titulo: 'Anthropic corrige 18,000 fallos de seguridad', desc: 'La lección de seguridad para una empresa mexicana.' },
+    ],
+    contenido: `
+<p>El 47% de las PyMEs mexicanas ya usa inteligencia artificial, pero <strong>solo 11% llega a un nivel avanzado de integración</strong>. El dato es del estudio "Desbloqueando el potencial de la IA en México 2026", que Strand Partners hizo para Amazon Web Services, y se retomó este 30 de noviembre.</p>
+
+<p>Esa distancia, entre usar una herramienta y rediseñar un proceso, es la diferencia entre ahorrarse unas horas a la semana y ganar capacidad real de operación.</p>
+
+<h2>Lo que dicen los estudios</h2>
+
+<ul>
+  <li><strong>AWS / Strand Partners:</strong> 48% de las empresas mexicanas usa IA, contra 38% un año antes. Son unas 550,000 empresas nuevas en doce meses y más de 2.5 millones en total.</li>
+  <li><strong>ASEM, Radiografía del Emprendimiento 2026:</strong> 70.2% de las empresas encuestadas usa IA en algún proceso; el año anterior era 54.5%. La usan sobre todo para diseño gráfico (50.5%), análisis de datos (38.4%) y textos (38.2%).</li>
+  <li><strong>El nivel:</strong> entre las que ya la usan, 63% está en nivel básico, 24% en intermedio y 13% en avanzado.</li>
+</ul>
+
+<p>Las cifras cambian según cómo pregunta cada estudio, pero todas apuntan a lo mismo: muchas empresas la tienen, pocas la aprovechan.</p>
+
+<h2>El freno no es la tecnología</h2>
+
+<p>Según ASEM, entre las empresas que todavía no usan IA, <strong>45.5% no sabe cómo implementarla</strong> y 40.5% no identifica para qué le serviría. No es falta de dinero ni de equipo de sistemas: es no saber por dónde empezar.</p>
+
+<p>Hay una señal buena: 25.5% de las empresas que usan IA ya la aplica para automatizar con agentes o copilotos, y en consultoría y servicios profesionales sube a 41.1%. Ahí es donde se nota el resultado.</p>
+
+<h2>Por dónde empezar: una tarea, no una herramienta</h2>
+
+<p>El error común es comprar la herramienta y esperar que la gente le encuentre uso. Funciona al revés: se elige una tarea que se repite todos los días y que hoy le cuesta horas a alguien, y se rediseña completa.</p>
+
+<ol>
+  <li><strong>Contestar y dar seguimiento a prospectos.</strong> Un agente en WhatsApp que responde al momento, califica y agenda, conectado a tu CRM.</li>
+  <li><strong>Cotizar.</strong> Que la cotización salga en minutos con tus precios y tus proveedores, no en días.</li>
+  <li><strong>Reportes de dirección.</strong> Que los números de cada área se armen solos desde los archivos que ya existen.</li>
+</ol>
+
+<p>Con una sola de esas tres funcionando ya hay un antes y un después que se puede medir en horas y en pesos.</p>
+
+<h2>Y con orden: ISO/IEC 42001 e ISO 27001</h2>
+
+<p>En una PyME el riesgo más común es que cada quien use la IA que quiera con la información de los clientes. ISO/IEC 42001 (gestión de inteligencia artificial) e ISO 27001 (seguridad de la información) dan el criterio para evitarlo: qué datos puede tocar cada herramienta, quién es responsable y qué se hace si algo sale mal. Trabajar así también abre puertas con clientes grandes que ya lo exigen.</p>
+
+<h2>Qué hacemos en GH Specialist</h2>
+
+<p>Desarrollamos e implementamos el proceso completo y lo dejamos funcionando en tu empresa: agentes de WhatsApp con CRM, cotizadores, reportes automáticos. No es solo una capacitación; es una consultoría para bajar costos y tiempos y subir la utilidad, con precio fijo y con criterio de ISO/IEC 42001 e ISO 27001. Puedes ver cómo trabajamos en <a href="../servicios/capacitaciones-ia-empresas.html">consultoría de IA para empresas</a> y los resultados en <a href="casos-reales-ia-empresas-mexicanas.html">casos reales</a>.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://prensamercosur.org/2026/11/30/mexico-pymes-en-mexico-47-usa-ia-solo-11-agentes/" target="_blank" rel="noopener">Prensa Mercosur: PyMEs en México, 47% usa IA y solo 11% a nivel avanzado</a></li>
+  <li><a href="https://www.xataka.com.mx/robotica-e-ia/mexico-tiene-2-5-millones-empresas-usando-ia-problema-que-mayoria-solo-usa-para-basico" target="_blank" rel="noopener">Xataka México: más de 2.5 millones de empresas ya usan IA</a></li>
+</ul>
+`,
+  },
 ];
