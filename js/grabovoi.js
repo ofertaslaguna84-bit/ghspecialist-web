@@ -5,7 +5,7 @@
 (function () {
   var s = document.currentScript || {};
   var d = s.dataset || {};
-  var BG = d.bg || 'linear-gradient(90deg,#3B1580,#4C1D95,#3B1580)';
+  var BG = d.bg || 'linear-gradient(90deg,#1A0F3C,#2A1460,#1A0F3C)';
   var NUM = d.num || '#fff';
   var DESC = d.desc || 'rgba(255,255,255,.6)';
   var SEP = d.sep || 'rgba(255,255,255,.35)';
