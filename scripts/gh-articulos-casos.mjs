@@ -9,7 +9,7 @@ export const ARTICULOS_CASOS = [
     title: 'Casos reales de IA en empresas mexicanas: 7 resultados medidos',
     h1: 'Casos reales de IA en empresas mexicanas: 7 resultados medidos',
     description:
-      'Siete casos reales de inteligencia artificial en empresas de México y el extranjero: $4 millones de ahorro detectados, 8,000 contratistas en 2 semanas, cotizaciones de días a 15 minutos y ventas en línea de USD $6,000 a $25,000.',
+      'Siete casos reales de inteligencia artificial en empresas de México y el extranjero: $4 millones de ahorro detectados, 8,000 contratistas en 2 semanas, cotizaciones de días a 15 minutos y ventas en línea de USD $6,000–$10,000 al mes a más de $50,000 en dos meses.',
     ogTitle: 'Casos reales de IA en empresas mexicanas: 7 resultados medidos',
     ogDescription:
       'No lo que la IA podría hacer: lo que ya hizo en una desarrolladora, una distribuidora farmacéutica, una consultoría industrial, una marca de artesanía y una cementera. Con cifras.',
@@ -50,11 +50,11 @@ export const ARTICULOS_CASOS = [
 
 <p><a href="https://crea-consultoria.com" target="_blank" rel="noopener">Crea Consultoría</a> implementa sistemas ISO, gestión energética (ISO 50001) y trámites EHS para plantas industriales del norte y occidente del país. Construimos su página con contenido pensado para Google y para las IA (lo que hoy se llama GEO) y la posicionamos en los primeros lugares a nivel nacional. Resultado: la han contactado empresas de Qatar para proyectos millonarios en dólares, empresas de Atlanta, LEGO, Urrea y varias más. Sin pauta.</p>
 
-<h2>Caso 5 · Artefashion: ventas en línea de USD $6,000 a $25,000 al mes en semanas</h2>
+<h2>Caso 5 · Artefashion: de USD $6,000–$10,000 al mes a más de $50,000 en dos meses</h2>
 
 <p><strong>4 veces las ventas mensuales en línea</strong>, con catálogo en eBay, Faire y una página de mayoreo posicionada en SEO y GEO.</p>
 
-<p><a href="https://www.artefashionmexico.com/" target="_blank" rel="noopener">Artefashion</a> es una empresa internacional de artesanía mexicana con sede en Europa y Estados Unidos. Su catálogo existía, pero no estaba donde compran los mayoristas. Subimos sus productos con imágenes y fichas optimizadas a eBay y Faire, construimos su página de mayoreo y la posicionamos en buscadores y en las IA. En semanas pasó de USD $6,000 a USD $25,000 mensuales en ventas en línea.</p>
+<p><a href="https://www.artefashionmexico.com/" target="_blank" rel="noopener">Artefashion</a> es una empresa internacional de artesanía mexicana con sede en Europa y Estados Unidos. Su catálogo existía, pero no estaba donde compran los mayoristas. Con un agente de IA subimos sus productos con imágenes y fichas optimizadas a Faire, Etsy y eBay en minutos por canal, y construimos su página de mayoreo en horas; hoy seguimos trabajando su posicionamiento en buscadores y en las IA. Vendía entre USD $6,000 y $10,000 al mes; en los dos meses desde que arrancó en Faire lleva más de USD $50,000 en ventas en línea.</p>
 
 <h2>Caso 6 · Cementera global: una dinámica con IA para que los trabajadores vean los riesgos antes del accidente</h2>
 
