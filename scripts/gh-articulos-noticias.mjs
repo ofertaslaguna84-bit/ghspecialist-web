@@ -475,4 +475,94 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+
+  {
+    slug: 'cisa-herramientas-ia-atacan-redes-gobierno-que-hacer-empresa',
+    title: 'CISA: herramientas de IA ya atacan redes de gobierno',
+    h1: 'CISA nombra las herramientas de IA con las que ya están atacando redes de gobierno en Estados Unidos',
+    description:
+      'La agencia de ciberseguridad de EE. UU. confirmó numerosos ataques con agentes de IA y nombró cinco herramientas. Qué cambia y qué hacer en tu empresa.',
+    ogTitle: 'CISA nombra las herramientas de IA con las que ya están atacando redes de gobierno',
+    ogDescription:
+      'No inventan ataques nuevos: hacen los de siempre más rápido y contra más empresas. En algunos casos, de elegir al objetivo a tener acceso privilegiado pasaron menos de tres horas.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'canada-ciberataque-gobierno-robo-datos-ia-que-revisar-empresa.html', titulo: 'Canadá confirma ciberataque; sospechan uso de IA', desc: 'Qué pasó y qué revisar hoy en tu empresa.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+      { slug: 'ia-google-anthropic-falla-18-anos-arranque-servidores.html', titulo: 'IA de Google y Anthropic halla falla de 18 años', desc: 'Por qué el parche tarda meses en llegar a tus servidores.' },
+    ],
+    contenido: `
+<p>La agencia de ciberseguridad de Estados Unidos, CISA, confirmó esta semana que <strong>ha atendido "numerosos" ataques hechos con agentes de inteligencia artificial</strong> contra dependencias federales, gobiernos estatales y locales, y empresas de infraestructura crítica. Y publicó los nombres de las herramientas.</p>
+
+<p>Hasta ahora, que los atacantes usaran IA era una sospecha que aparecía en cada incidente. Con este aviso ya es un hecho documentado por la autoridad, con nombre y apellido.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>El aviso:</strong> CISA publicó una alerta sobre lo que llama marcos ofensivos agénticos: programas que usan agentes de IA para automatizar las etapas de una intrusión.</li>
+  <li><strong>Los nombres:</strong> la agencia menciona cinco: ARTEX, Cairn, PentAGI, HexStrike y Cyber Strike AI. Varias nacieron como herramientas abiertas para pruebas de seguridad.</li>
+  <li><strong>El alcance:</strong> según el texto que citan The Record y The Register, a noviembre de 2026 CISA "ha observado y respondido a numerosos incidentes" con estas herramientas en agencias federales civiles, gobiernos estatales, locales y tribales, y organizaciones de infraestructura crítica.</li>
+  <li><strong>La velocidad:</strong> The Register reporta que, según el FBI, algunos ataques con ARTEX llegaron a tener acceso privilegiado en menos de tres horas.</li>
+  <li><strong>Quién las usa:</strong> Microsoft dijo que grupos respaldados por los gobiernos de China y Corea del Norte están entre quienes usan ARTEX, de acuerdo con The Register.</li>
+  <li><strong>El contexto:</strong> el aviso llega la misma semana en que Canadá y Reino Unido reconocieron ataques a sus gobiernos con sospecha de uso de IA.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe</strong> que estas herramientas no inventan técnicas ni fallas nuevas. CISA lo dice así: permiten a los atacantes "operar a mayor velocidad y escala", con más organizaciones atacadas y más caminos probados en cada una.</li>
+  <li><strong>Se sabe</strong> que explotan lo de siempre: programas sin actualizar, contraseñas sin segundo factor y cuentas con más permisos de los necesarios.</li>
+  <li><strong>No se sabe</strong> cuántas dependencias fueron afectadas. Un vocero de CISA declinó dar el número, según The Record.</li>
+  <li><strong>No se sabe</strong> cómo respondió la agencia a cada caso ni quién estuvo detrás; CISA no quiso dar más detalles, reporta The Register.</li>
+  <li><strong>La fecha exacta varía según la fuente:</strong> The Register ubica la publicación el lunes 30 de noviembre y The Record el martes 1 de diciembre.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Ya no hay que ser un blanco importante.</strong> Si atacar es barato y automático, el atacante ya no escoge: prueba con todos. Una empresa mediana en México entra en la misma lista que una dependencia de gobierno.</li>
+  <li><strong>El tiempo de reacción se acortó.</strong> Si entre elegir a la víctima y tener acceso privilegiado pasan menos de tres horas, revisar los sistemas una vez al mes ya no alcanza.</li>
+  <li><strong>El atacante ya no necesita ser experto.</strong> El FBI describe que ARTEX permite a gente con poca preparación técnica operar contra muchos objetivos a la vez, según The Record.</li>
+  <li><strong>Lo que te protege sigue siendo lo básico.</strong> Como las herramientas atacan las fallas conocidas, quien las tiene cerradas queda fuera de la primera ronda.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<p>CISA pidió tomar estas medidas "de inmediato". Aplican igual para una empresa:</p>
+
+<ol>
+  <li><strong>Reduce lo que tienes expuesto a internet.</strong> Portales viejos, accesos remotos y paneles de administración que nadie usa: se apagan o se esconden.</li>
+  <li><strong>Actualiza primero lo de mayor riesgo:</strong> lo que da a internet y lo que tiene fallas que ya se están explotando.</li>
+  <li><strong>Pon verificación en dos pasos resistente al phishing</strong> en correo, banca, CRM y administración. Una llave física o la app del proveedor, no el código por SMS.</li>
+  <li><strong>Separa tus redes:</strong> que la computadora de recepción no pueda llegar al servidor de contabilidad.</li>
+  <li><strong>Da a cada cuenta el permiso mínimo</strong> que necesita para trabajar y quita los de administrador que sobran.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>Las cinco medidas de CISA son controles que ISO 27001 ya pide de forma ordenada: inventario de activos, gestión de vulnerabilidades, control de accesos y segmentación, con responsables y revisiones periódicas. La diferencia entre tenerlos "más o menos" y tenerlos bajo un sistema es justo lo que una herramienta automática pone a prueba.</p>
+
+<p>ISO/IEC 42001 cubre la otra mitad: los agentes de IA que tu propia empresa ya usa o va a usar. Qué pueden hacer por su cuenta, con qué accesos y quién los supervisa. Un agente con permisos de más es una puerta igual que una cuenta olvidada. En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> es nuestro servicio de ciberseguridad con IA. Agentes que revisan todos los días lo que tu empresa tiene expuesto, con accesos de solo lectura, y un reporte mensual que una persona revisa contigo: una hoja para Dirección en español llano y una hoja técnica para tu equipo de TI o tu proveedor.</p>
+
+<p>Es vigilancia, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD, con el mismo precio en México y en Estados Unidos.</p>
+
+<p>Además, los procesos de IA que implementamos en cada departamento se diseñan con criterio de ISO/IEC 42001 e ISO 27001: evaluación de riesgos, control de datos y responsables definidos. Si quieres saber cómo se vería en tu operación, empieza por <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a>.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs" target="_blank" rel="noopener">The Record: CISA responding to 'numerous' AI attacks on federal, state agencies</a></li>
+  <li><a href="https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752" target="_blank" rel="noopener">The Register: CISA warns of numerous AI attacks on US government, critical infrastructure systems</a></li>
+  <li><a href="https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677" target="_blank" rel="noopener">The Register: Canadá y Reino Unido reconocen ataques con sospecha de uso de IA</a></li>
+</ul>
+`,
+  },
 ];
