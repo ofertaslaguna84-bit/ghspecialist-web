@@ -565,4 +565,92 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+
+  {
+    slug: 'nsa-ocho-tecnologicas-cifrado-poscuantico-acelerar-migracion',
+    title: 'NSA y 8 tecnológicas: migra ya al cifrado poscuántico',
+    h1: 'La NSA y ocho gigantes tecnológicos piden acelerar ya el cambio al cifrado poscuántico',
+    description:
+      'Amazon, Apple, Google, Microsoft, OpenAI y otras respaldaron el aviso de la NSA para migrar el cifrado. Qué se sabe, qué no y qué hacer en tu empresa.',
+    ogTitle: 'La NSA y ocho gigantes tecnológicos piden acelerar ya el cambio al cifrado poscuántico',
+    ogDescription:
+      'El gobierno de EE. UU. dice que no hay una amenaza inmediata y generalizada, pero pide migrar de inmediato. El director de Cloudflare: "No lo ignoren".',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'anthropic-cifrado-poscuantico-que-hacer-en-tu-empresa.html', titulo: 'Anthropic y el cifrado poscuántico', desc: 'El hallazgo del lunes que abrió esta semana y qué hacer en tu empresa.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+      { slug: 'cisa-herramientas-ia-atacan-redes-gobierno-que-hacer-empresa.html', titulo: 'CISA: herramientas de IA ya atacan redes de gobierno', desc: 'Las cinco herramientas que nombró la agencia y las medidas que pidió.' },
+    ],
+    contenido: `
+<p>El miércoles 2 de diciembre, <strong>ocho de las empresas de tecnología más grandes del mundo publicaron un comunicado conjunto</strong> para pedir que las organizaciones cambien cuanto antes su cifrado a los nuevos estándares poscuánticos. Lo hicieron para respaldar un aviso de la NSA, la agencia de seguridad nacional de Estados Unidos, que pide acelerar esa migración "de inmediato".</p>
+
+<p>El cifrado es lo que protege la banca en línea, el correo, las contraseñas y las firmas electrónicas. Que el gobierno de Estados Unidos y sus principales proveedores de tecnología salgan el mismo día a decir "cámbienlo ya" no es común.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>El comunicado:</strong> Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle dijeron que apoyan "firmemente" la guía del gobierno de Estados Unidos que pide adoptar los algoritmos poscuánticos del NIST y acelerar la migración lo antes posible. Son dos frases, sin detalles técnicos.</li>
+  <li><strong>El aviso de la NSA:</strong> la agencia pidió a quienes operan sistemas de seguridad nacional y a sus proveedores acelerar de inmediato la transición al cifrado poscuántico, según reportan CNBC y Al Jazeera.</li>
+  <li><strong>El motivo que dio:</strong> de acuerdo con el texto de la NSA que cita el criptógrafo Filippo Valsorda, empresas tecnológicas de frontera avisaron al gobierno, de forma responsable, de "descubrimientos recientes que afectan la seguridad de algunos sistemas criptográficos actualmente en uso".</li>
+  <li><strong>El antecedente:</strong> el lunes, Anthropic informó que uno de sus modelos internos encontró la forma de resolver un problema matemático de décadas, importante para la criptografía, y dijo que el hallazgo no representa una amenaza inmediata para los sistemas actuales, según CNBC.</li>
+  <li><strong>Las reacciones:</strong> el director de Cloudflare, Matthew Prince, escribió en X: "No lo ignoren. No lo subestimen", y agregó que todavía no pueden dar todos los detalles. Sundar Pichai, de Google, celebró que la industria se coordine para esta transición.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe</strong> que las autoridades no ven un riesgo inmediato. En un comunicado conjunto, la NSA, la oficina del director nacional de ciberseguridad y CISA dijeron que, según su evaluación actual, los avances recientes no representan "una amenaza inmediata y generalizada" para el cifrado.</li>
+  <li><strong>Se sabe</strong> que aun así piden moverse rápido, y que los estándares a los que hay que migrar ya existen: el NIST los publicó en 2024.</li>
+  <li><strong>No se sabe</strong> qué se descubrió exactamente. Ni la NSA ni las empresas lo han explicado, y Prince confirmó que todavía no pueden hacerlo.</li>
+  <li><strong>No está confirmado</strong> qué sistemas quedan más débiles. Filippo Valsorda, criptógrafo independiente, deduce de las recomendaciones del aviso que el problema estaría en las curvas elípticas de 256 bits, muy usadas en internet, y que se trataría de un ataque con computadoras normales y no cuánticas. Él mismo lo presenta como una inferencia.</li>
+  <li><strong>No está confirmado</strong> que alguien esté usando ya estos hallazgos para atacar.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Usas ese cifrado todos los días.</strong> Está en tu banca, tu correo, tu sitio web, tu VPN y la firma electrónica con la que facturas.</li>
+  <li><strong>Lo que hoy se guarda se puede leer después.</strong> Alguien puede copiar ahora tus comunicaciones cifradas y abrirlas cuando el cifrado deje de resistir. Contratos, expedientes y datos de clientes con vida larga son los más expuestos.</li>
+  <li><strong>La mayor parte del cambio la hacen tus proveedores.</strong> Google, Microsoft, Apple y Cloudflare lo van a entregar en actualizaciones. Pero solo te llega si tus equipos, servidores y programas están al día.</li>
+  <li><strong>Lo que es tuyo, lo cambias tú.</strong> Servidores propios, sistemas hechos a la medida, equipos de red viejos y conexiones con proveedores no se actualizan solos.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de dónde usas cifrado:</strong> sitio web, correo, VPN, accesos remotos, respaldos, firma electrónica y conexiones con bancos y proveedores. El aviso de la NSA empieza por ese inventario.</li>
+  <li><strong>Actualiza todo lo que puedas:</strong> navegadores, sistemas operativos, servidores y equipos de red. Las versiones recientes ya traen el intercambio de llaves híbrido que combina el método actual con el poscuántico.</li>
+  <li><strong>Pregunta a tus proveedores</strong> de nube, hospedaje, correo y sistema administrativo en qué fecha tendrán cifrado poscuántico. Pídelo por escrito.</li>
+  <li><strong>Ubica lo que no se puede actualizar:</strong> el servidor viejo, el sistema que ya nadie mantiene, el equipo sin soporte. Eso necesita un plan de reemplazo con fecha.</li>
+  <li><strong>Identifica la información que debe seguir siendo secreta en cinco o diez años</strong> y dale prioridad.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 pide exactamente lo que este aviso obliga a hacer de prisa: saber qué activos tienes, qué controles criptográficos usa cada uno, quién es responsable y cómo se actualizan. La empresa que ya lleva ese inventario puede contestar en una tarde qué tiene que cambiar. La que no, primero tiene que averiguar qué tiene.</p>
+
+<p>ISO/IEC 42001 atiende lo que hay detrás de la noticia: la IA ya encuentra cosas que cambian las reglas de la seguridad, y las empresas que la usan necesitan evaluar sus riesgos y definir quién supervisa. En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> es nuestro servicio de ciberseguridad con IA. Agentes que revisan todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: qué versiones corres, qué quedó sin actualizar y qué cifrado ofrece cada servicio. Cada mes una persona revisa contigo el reporte, con una hoja para Dirección en español llano y una hoja técnica para tu equipo de TI o tu proveedor.</p>
+
+<p>Es vigilancia, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD, con el mismo precio en México y en Estados Unidos.</p>
+
+<p>Y si tu empresa ya usa o va a usar IA en sus procesos, en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> los diseñamos con criterio de ISO/IEC 42001 e ISO 27001: evaluación de riesgos, control de datos y responsables definidos.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener">OpenAI: Joint statement on transition to post-quantum cryptography</a></li>
+  <li><a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html" target="_blank" rel="noopener">CNBC: Tech giants urge post-quantum encryption after NSA cybersecurity warning</a></li>
+  <li><a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning" target="_blank" rel="noopener">Al Jazeera: Tech giants urge shift to post-quantum encryption after US gov't warning</a></li>
+  <li><a href="https://words.filippo.io/nsa-advisory/" target="_blank" rel="noopener">Filippo Valsorda: What to Make of the NSA Advisory</a></li>
+</ul>
+`,
+  },
 ];
