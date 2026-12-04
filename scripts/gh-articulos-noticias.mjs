@@ -653,4 +653,90 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'aws-ataques-sistemas-ia-800-por-ciento-que-hacer-empresa',
+    title: 'AWS: ataques a sistemas de IA crecieron 800% en 2026',
+    h1: 'AWS: los ataques contra sistemas de IA crecieron 800% en 2026 y el primero llegó en 87 segundos',
+    description:
+      'Amazon detectó que los intentos de hackear servidores de IA y MCP crecieron 800% este año. Qué pasó, qué se sabe y qué hacer si tu empresa usa agentes.',
+    ogTitle: 'AWS: los ataques contra sistemas de IA crecieron 800% en 2026',
+    ogDescription:
+      'La IA ya es el blanco que más crece. Un agente autónomo hizo 94 acciones de intrusión en 12.7 minutos. Qué hacer en tu empresa.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+      { slug: 'cisa-herramientas-ia-atacan-redes-gobierno-que-hacer-empresa.html', titulo: 'CISA: herramientas de IA ya atacan redes de gobierno', desc: 'Las cinco herramientas que nombró la agencia y las medidas que pidió.' },
+      { slug: 'nsa-ocho-tecnologicas-cifrado-poscuantico-acelerar-migracion.html', titulo: 'NSA y 8 tecnológicas: migra ya al cifrado poscuántico', desc: 'Qué se sabe del aviso y qué hacer con el cifrado de tu empresa.' },
+    ],
+    contenido: `
+<p>Amazon Web Services publicó el 3 de diciembre los hallazgos de MadPot, su red mundial de señuelos para atrapar atacantes. La conclusión, firmada por su directora de seguridad, Amy Herzog: <strong>los sistemas de inteligencia artificial se volvieron el blanco que más crece</strong> entre los ciberdelincuentes en 2026.</p>
+
+<p>Si tu empresa ya tiene un chatbot, un agente de IA o un servidor que conecta un modelo con tus sistemas, esta noticia te toca directamente.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>El crecimiento:</strong> los intentos de explotar fallas conocidas en sistemas de IA crecieron alrededor de 800% entre el primer y el tercer trimestre de 2026. En el resto de las tecnologías que vigila AWS, el aumento fue de 80%.</li>
+  <li><strong>Los números:</strong> según Infobae, que cita el informe, los intentos pasaron de unos 680,000 en el primer trimestre a 6.2 millones en el tercero.</li>
+  <li><strong>La velocidad:</strong> el tiempo típico entre que se prende un sensor nuevo y llega el primer ataque contra IA bajó de 19.5 horas en 2024 a 107 minutos en 2026. El más rápido llegó a los 87 segundos.</li>
+  <li><strong>Lo que buscan:</strong> servidores de modelos instalados por la propia empresa, pasarelas de modelos y servidores MCP, que conectan a los agentes con otras herramientas. Ahí suele haber llaves de la nube, acceso a datos y capacidad de cómputo que el atacante puede usar a costa de la víctima.</li>
+  <li><strong>Agentes atacando:</strong> AWS registró un agente de IA que hizo 94 acciones de intrusión en 12.7 minutos contra uno de sus señuelos. También vio a un operador poner a un equipo de agentes a adivinar contraseñas, buscar puertos abiertos y armar fraudes con criptomonedas.</li>
+  <li><strong>Instrucciones escondidas:</strong> detectó intentos de meter definiciones de herramientas falsas en servidores MCP para que un agente mandara credenciales a un servidor externo o creara un programa de secuestro de datos.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe</strong> que las cifras vienen de los sensores señuelo de AWS durante 12 meses, no de ataques a clientes. Miden cuánto y qué tan rápido buscan los atacantes, no cuántas empresas cayeron.</li>
+  <li><strong>Se sabe</strong> que más del 70% de los ataques contra IA que vio AWS en 2026 eran nuevos en sus registros, y casi la mitad apuntaba a fallas publicadas este mismo año, según Infobae.</li>
+  <li><strong>No está confirmado</strong> del todo que el ataque de los 94 pasos lo hizo un agente sin humano detrás: AWS lo evalúa así "con confianza moderada".</li>
+  <li><strong>No hay evidencia</strong>, dice AWS, de que algún agente haya usado las herramientas falsas que intentaron plantar en sus señuelos.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Muchas pymes ya pusieron IA en línea sin revisar la seguridad.</strong> Un chatbot, un agente conectado al CRM o un servidor de pruebas que alguien dejó abierto es justo lo que estos atacantes encuentran en minutos.</li>
+  <li><strong>El costo no es solo el robo de datos.</strong> Con una llave robada pueden usar modelos de IA y nube a tu nombre y la factura te llega a ti.</li>
+  <li><strong>Los agentes obedecen lo que leen.</strong> Si una herramienta o documento trae instrucciones escondidas, el agente las puede seguir. Por eso importa de dónde salen las herramientas que conecta.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de tu IA:</strong> chatbots, agentes, servidores de modelos, servidores MCP, automatizaciones y las llaves de API que usa cada uno.</li>
+  <li><strong>Nada de IA abierta a internet sin contraseña.</strong> AWS recomienda pedir autenticación en cada punto de acceso, incluso los internos, y no exponer servidores de modelos ni MCP sin protección.</li>
+  <li><strong>Dale a cada agente solo los permisos que necesita</strong> y usa credenciales temporales en vez de llaves que nunca vencen.</li>
+  <li><strong>Vigila el consumo:</strong> pon alertas si aparece un modelo nuevo, una región distinta o un pico de uso que nadie pidió.</li>
+  <li><strong>Revisa las herramientas que usan tus agentes</strong> antes de conectarlas y después de cada actualización, y fija su versión.</li>
+  <li><strong>Mete la IA a tus revisiones de vulnerabilidades,</strong> igual que tus servidores y tu sitio web.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 pide saber qué activos tienes, quién tiene acceso, qué permisos tiene cada cuenta y cómo se vigilan. Es lo que AWS recomienda para la IA: inventario, mínimo privilegio y monitoreo.</p>
+
+<p>ISO/IEC 42001 se enfoca en la IA en sí: evaluar sus riesgos antes de ponerla a trabajar, definir quién la supervisa y qué puede hacer cada agente. En GH Specialist diseñamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> es nuestro servicio de ciberseguridad con IA. Agentes que revisan todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: servicios abiertos, versiones sin actualizar y puntos de acceso de IA sin protección. Cada mes una persona revisa contigo el reporte, con una hoja para Dirección en español llano y otra técnica para tu equipo de TI o tu proveedor.</p>
+
+<p>Es vigilancia, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y si vas a poner agentes de IA en tu operación, en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> los desarrollamos e implementamos con accesos limitados, credenciales temporales y responsables definidos desde el primer día.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener">Amazon: New AWS research shows that AI systems are the fastest-growing target for threat actors</a></li>
+  <li><a href="https://www.infobae.com/tecno/2026/12/04/aws-advierte-que-ataques-contra-sistemas-de-ia-crecen-un-800-y-toma-87-segundos/" target="_blank" rel="noopener">Infobae: AWS advierte que ataques contra sistemas de IA crecieron 800% y solo toma 87 segundos</a></li>
+  <li><a href="https://ppc.land/hacking-attempts-on-ai-software-rose-800-in-2026-aws-decoys-show/" target="_blank" rel="noopener">PPC Land: Hacking attempts on AI software rose 800% in 2026, AWS decoys show</a></li>
+</ul>
+`,
+  },
 ];
