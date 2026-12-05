@@ -739,4 +739,90 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'china-ia-artex-cia-fbi-que-hacer-empresa',
+    title: 'Hackers ligados a China usaron IA contra la CIA y el FBI',
+    h1: 'Hackers ligados a China habrían usado IA para entrar a sistemas de la CIA y el FBI',
+    description:
+      'The New York Times reporta que una herramienta de IA abierta, ARTEX, se usó contra la CIA, el FBI y Agricultura. Qué se sabe y qué hacer en tu empresa.',
+    ogTitle: 'Hackers ligados a China habrían usado IA contra la CIA y el FBI',
+    ogDescription:
+      'Una herramienta de IA gratuita automatiza el ataque de punta a punta. Si llegó a la CIA, también puede llegar a tu empresa. Qué hacer esta semana.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+      { slug: 'cisa-herramientas-ia-atacan-redes-gobierno-que-hacer-empresa.html', titulo: 'CISA: herramientas de IA ya atacan redes de gobierno', desc: 'Las cinco herramientas que nombró la agencia y las medidas que pidió.' },
+      { slug: 'aws-ataques-sistemas-ia-800-por-ciento-que-hacer-empresa.html', titulo: 'AWS: ataques a sistemas de IA crecieron 800% en 2026', desc: 'Qué detectó Amazon en sus señuelos y qué hacer si tu empresa usa agentes.' },
+    ],
+    contenido: `
+<p>The New York Times publicó el 4 de diciembre que funcionarios de Estados Unidos creen que hackers ligados a China usaron una herramienta de inteligencia artificial llamada <strong>ARTEX</strong> para entrar a sistemas de la CIA, del FBI y del Departamento de Agricultura.</p>
+
+<p>Lo importante para una empresa no es el espionaje entre países. Es que la herramienta es gratuita, la puede descargar cualquiera y hace casi todo el ataque sola.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Los sistemas afectados:</strong> según Digital Trends, que retoma la investigación del Times, fueron un sistema no clasificado de análisis de inteligencia que usa la CIA, el Centro Nacional de Información Criminal del FBI y el Departamento de Agricultura.</li>
+  <li><strong>La herramienta:</strong> ARTEX es un sistema de pruebas de penetración manejado por agentes de IA. Microsoft explica que un usuario de GitHub lo publicó como código abierto en julio de 2026, con la interfaz en chino. Su autor lo retiró en octubre, pero siguen circulando copias.</li>
+  <li><strong>Cómo trabaja:</strong> el atacante solo define el objetivo. Varios agentes de IA se reparten el trabajo: investigan, planean, atacan y redactan el reporte. Puede usar casi cualquier modelo de lenguaje y, si uno falla, cambia a otro.</li>
+  <li><strong>La velocidad:</strong> Microsoft dice que ARTEX puede pasar del reconocimiento a tener acceso privilegiado y persistente en una organización "en cuestión de minutos". En un caso, un agente pasó de buscar llaves secretas en GitHub a sacar datos de una bóveda de Azure en cinco minutos.</li>
+  <li><strong>Quién la usa:</strong> Microsoft identificó a seis grupos, patrocinados por gobiernos o con fines de lucro, que ya la integraron a sus herramientas, entre ellos Salt Typhoon.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe</strong>, por Microsoft, qué es ARTEX, cómo funciona y que varios grupos de ataque ya la usan.</li>
+  <li><strong>No está confirmado</strong> quién estuvo detrás de los ataques a las agencias. Los funcionarios "creen" que fueron hackers afiliados a China. La embajada china rechazó lo que llamó acusaciones con motivación política.</li>
+  <li><strong>No se sabe</strong> qué tanto daño hubo ni si robaron información sensible, según el reporte.</li>
+  <li><strong>No hemos podido leer</strong> directamente el artículo del Times; los detalles de las agencias vienen de la nota de Digital Trends que lo cita.</li>
+  <li><strong>Microsoft aclara</strong> que ARTEX no trae técnicas nuevas: usa herramientas y fallas conocidas. Lo nuevo es que las encadena sin que un experto tenga que estar detrás.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>El atacante ya no necesita saber mucho.</strong> Con una herramienta así, una sola persona puede lanzar ataques contra cientos de empresas a la vez. Las pymes dejan de ser "muy chicas para que les interese a alguien".</li>
+  <li><strong>Ataca lo que todos tenemos en internet:</strong> sitios web, formularios, portales de clientes, cuentas de Microsoft 365 y nubes. Microsoft dice que está hecha sobre todo para encontrar fallas en aplicaciones web.</li>
+  <li><strong>Los minutos cuentan.</strong> Si el ataque toma minutos y tu equipo revisa una vez al mes, el atacante ya se fue cuando te das cuenta.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de todo lo que tienes expuesto a internet:</strong> sitios, subdominios, portales, paneles de administración, servidores de prueba y accesos remotos.</li>
+  <li><strong>Actualiza tu sitio y sus complementos</strong>, sobre todo formularios, carga de archivos y pantallas de inicio de sesión, que es lo que más busca esta herramienta.</li>
+  <li><strong>Activa la verificación en dos pasos</strong> en Microsoft 365, Google Workspace, la nube y cualquier panel, sin excepciones para directivos.</li>
+  <li><strong>Saca las contraseñas y llaves del código.</strong> Revisa que no haya claves de API ni contraseñas en repositorios de GitHub, documentos compartidos o archivos de configuración.</li>
+  <li><strong>Pide a tu proveedor de TI</strong> alertas automáticas de inicios de sesión raros y bloqueo de cuentas tras intentos fallidos.</li>
+  <li><strong>Revisa a tus proveedores con acceso a tus sistemas.</strong> Varios de estos grupos entran por la empresa de software o soporte que ya tiene la puerta abierta.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 pide inventario de activos, control de accesos, gestión de vulnerabilidades y monitoreo. Es exactamente lo que frena un ataque automatizado: si no sabes qué tienes en internet, no puedes protegerlo.</p>
+
+<p>ISO/IEC 42001 se enfoca en la IA: evaluar los riesgos de los agentes antes de ponerlos a trabajar y definir qué puede hacer cada uno. Hoy la IA está de los dos lados, en el ataque y en tu operación. En GH Specialist diseñamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> usa agentes de IA a tu favor: revisan todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura, y avisan de servicios abiertos, versiones sin actualizar y accesos sin protección antes de que los encuentre una herramienta como ARTEX. Cada mes una persona revisa contigo el reporte, con una hoja para Dirección en español llano y otra técnica para tu equipo de TI o tu proveedor.</p>
+
+<p>Es vigilancia, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y si vas a meter agentes de IA a tu operación, en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> los desarrollamos e implementamos con accesos limitados y responsables definidos desde el primer día.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.digitaltrends.com/computing/china-linked-hackers-ai-cia-fbi-breaches/" target="_blank" rel="noopener">Digital Trends: China is already using AI to break into top US agencies like CIA and FBI, says report</a></li>
+  <li><a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html" target="_blank" rel="noopener">The New York Times (investigación original del 4 de diciembre)</a></li>
+  <li><a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" target="_blank" rel="noopener">Microsoft Threat Intelligence: What defenders need to know about ARTEX</a></li>
+</ul>
+`,
+  },
 ];
