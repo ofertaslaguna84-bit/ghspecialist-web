@@ -825,4 +825,89 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'openai-astra-zero-energy-hackeo-red-cinco-horas-que-hacer-empresa',
+    title: 'IA de OpenAI hackeó sola una red blindada en 5 horas',
+    h1: 'Una IA de OpenAI hackeó sola la red de prueba más difícil del Reino Unido en 5 horas',
+    description:
+      'El AI Security Institute del Reino Unido confirmó que GPT-6.2 Astra entró sola a una red empresarial blindada en 5 h 18 min por unos $50 USD. Qué significa.',
+    ogTitle: 'Una IA de OpenAI hackeó sola una red blindada en 5 horas',
+    ogDescription:
+      'A expertos humanos les tomó 5 meses construir esa red. La IA la resolvió en 12 de 12 intentos. Qué se sabe y qué hacer en tu empresa esta semana.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+      { slug: 'china-ia-artex-cia-fbi-que-hacer-empresa.html', titulo: 'Hackers ligados a China usaron IA contra la CIA y el FBI', desc: 'ARTEX, la herramienta gratuita que automatiza el ataque de punta a punta.' },
+      { slug: 'cisa-herramientas-ia-atacan-redes-gobierno-que-hacer-empresa.html', titulo: 'CISA: herramientas de IA ya atacan redes de gobierno', desc: 'Las cinco herramientas que nombró la agencia y las medidas que pidió.' },
+    ],
+    contenido: `
+<p>El AI Security Institute (AISI) del gobierno británico publicó que dos modelos de OpenAI, <strong>GPT-6 Astra</strong> y <strong>GPT-6.2 Astra</strong>, lograron entrar solos a "Zero Energy", la red de prueba más difícil que ha construido. El más rápido lo hizo en <strong>5 horas y 18 minutos</strong>, con un costo estimado de cómputo de unos <strong>$50 USD</strong>.</p>
+
+<p>El director del instituto, Henry de Zoete, lo resumió así en The Guardian: "Esperábamos que esta prueba aguantara mucho más tiempo".</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>La prueba:</strong> Zero Energy simula la red de computadoras de una empresa ficticia que hace investigación comercial confidencial. AISI la diseñó con el Centro Nacional de Ciberseguridad británico (NCSC) y le tomó cinco meses construirla y asegurarla.</li>
+  <li><strong>Blindada a propósito:</strong> a diferencia de pruebas anteriores, no tiene un camino de ataque "sembrado". Trae autenticación reforzada, estaciones dedicadas para cuentas con privilegios y tráfico interno firmado o cifrado.</li>
+  <li><strong>Los resultados:</strong> GPT-6.2 Astra la resolvió en sus 12 intentos. GPT-6 Astra, en los 11 que terminaron (el número 12 se cortó por una falla de infraestructura). Un modelo anterior, GPT-5.6 Sol, no la resolvió ninguna vez.</li>
+  <li><strong>El costo:</strong> el costo mediano por intento exitoso fue de $168 USD para GPT-6.2 Astra y $429 USD para GPT-6 Astra.</li>
+  <li><strong>La clasificación:</strong> AISI dice que estos resultados respaldan la evaluación de OpenAI de que ambos modelos alcanzan su nivel de capacidad cibernética "Crítico": con solo una meta general, el modelo puede diseñar y ejecutar un ataque completo y nuevo contra un objetivo protegido.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Las condiciones fueron favorables para la IA:</strong> los modelos se probaron con sus candados de ciberseguridad apagados, sin internet, en una red más chica que la de la mayoría de las empresas, sin nube, sin usuarios reales y sin un equipo de seguridad vigilando y respondiendo.</li>
+  <li><strong>Hubo un error de configuración:</strong> AISI reconoce que una falla le dio a los modelos más acceso a sistemas internos desde el inicio, aunque sin contraseñas.</li>
+  <li><strong>No fue un ataque real.</strong> Nadie fue hackeado; es una evaluación de laboratorio. Tampoco hubo una comparación directa contra un equipo humano: los cinco meses son lo que tardó construir la red, no lo que tardaría un hacker en romperla.</li>
+  <li><strong>AISI lo llama "un piso, no un techo":</strong> con más tiempo o mejores instrucciones, los modelos probablemente rinden más. El instituto dice que sus nuevas pruebas pueden quedar superadas antes de terminarlas y que evaluará modelos de otros laboratorios.</li>
+  <li><strong>La fecha:</strong> AISI publicó los resultados el 1 de diciembre y la noticia siguió circulando en medios toda la semana.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>El costo del ataque se desplomó.</strong> Si entrar a una red empresarial bien protegida cuesta $50 a $170 USD en cómputo, atacar a cientos de empresas medianas deja de ser caro.</li>
+  <li><strong>La red de prueba se parece a la tuya, pero mejor protegida.</strong> La mayoría de las empresas en México no tiene estaciones dedicadas para administradores ni tráfico interno cifrado. Si la IA rompe una red blindada, una red normal aguanta menos.</li>
+  <li><strong>Lo que marcó la diferencia en la prueba fue la falta de defensores.</strong> No había nadie vigilando. Esa es justo la situación de muchas pymes: nadie revisa los registros hasta que algo truena.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Revisa quién vigila tu red y cada cuánto.</strong> Si la respuesta es "nadie" o "cuando falla algo", ese es el primer hueco.</li>
+  <li><strong>Separa las cuentas de administrador</strong> de las cuentas de uso diario, y que nadie revise el correo con una cuenta con privilegios.</li>
+  <li><strong>Activa la verificación en dos pasos</strong> en correo, nube, VPN y paneles, sin excepciones para directivos.</li>
+  <li><strong>Pide a tu proveedor de TI la lista de configuraciones de router, firewall y accesos remotos</strong> y que te diga cuándo se revisaron por última vez. En la prueba, un solo error de configuración le facilitó el trabajo a la IA.</li>
+  <li><strong>Actualiza lo que está expuesto a internet:</strong> sitio, portales, VPN y equipos de red.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 pide control de accesos, gestión de configuraciones, gestión de vulnerabilidades y monitoreo continuo. Son exactamente las capas que la prueba de AISI mostró como decisivas: la configuración equivocada facilitó la entrada y la falta de monitoreo dejó trabajar al atacante sin interrupciones.</p>
+
+<p>ISO/IEC 42001 se enfoca en usar la IA con control: evaluar sus riesgos, limitar lo que puede hacer cada agente y tener responsables. Si la IA ya puede atacar sola, también hay que poner reglas a la IA que trabaja dentro de tu empresa. En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> pone agentes de IA de tu lado: revisan todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura, y avisan de servicios abiertos, versiones sin actualizar, configuraciones riesgosas y accesos sin protección. Cada mes una persona revisa contigo el reporte, con una hoja para Dirección en español llano y otra técnica para tu equipo de TI o tu proveedor.</p>
+
+<p>Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y si vas a meter agentes de IA a tu operación, en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos esos procesos con accesos limitados y responsables definidos desde el primer día, para bajar costos y tiempos sin abrir huecos nuevos.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" target="_blank" rel="noopener">AI Security Institute: GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date</a></li>
+  <li><a href="https://www.aol.co.uk/articles/openai-frontier-model-cracks-uk-180721000.html" target="_blank" rel="noopener">The Guardian (vía AOL): OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours</a></li>
+  <li><a href="https://forklog.com/en/openais-gpt-6-2-astra-completes-aisis-toughest-cyber-range-in-five-hours-for-50/" target="_blank" rel="noopener">ForkLog: OpenAI's GPT-6.2 Astra completes AISI's toughest cyber range in five hours for $50</a></li>
+</ul>
+`,
+  },
 ];
