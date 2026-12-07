@@ -910,4 +910,87 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'nsa-frena-ia-criptografia-google-openai-anthropic-pausan-que-hacer-empresa',
+    title: 'La NSA frena a la IA que encontró fallas en el cifrado',
+    h1: 'La NSA frena a la IA que encontró fallas en el cifrado: Google, OpenAI y Anthropic pausaron su investigación',
+    description:
+      'Según Reuters, la NSA evalúa limitar la investigación de cifrado con IA y Google, OpenAI y Anthropic ya la pausaron. Qué se sabe y qué hacer en tu empresa.',
+    ogTitle: 'La NSA frena a la IA que encontró fallas en el cifrado de internet',
+    ogDescription:
+      'OpenAI y Anthropic dicen que sus modelos hallaron debilidades en parte del cifrado de internet. La NSA quiere ver primero esos hallazgos. Qué hacer.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'nsa-ocho-tecnologicas-cifrado-poscuantico-acelerar-migracion.html', titulo: 'NSA y 8 tecnológicas: migra ya al cifrado poscuántico', desc: 'El aviso del miércoles que abrió esta historia.' },
+      { slug: 'anthropic-cifrado-poscuantico-que-hacer-en-tu-empresa.html', titulo: 'Anthropic y el cifrado poscuántico', desc: 'Qué se sabe, qué no está confirmado y qué revisar en tu empresa.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>La Agencia de Seguridad Nacional de Estados Unidos (NSA) evalúa poner límites a la investigación de cifrado hecha con inteligencia artificial, según publicó Reuters el domingo 6 de diciembre con base en dos personas que conocen el tema. Al mismo tiempo, <strong>Google, OpenAI y Anthropic ya pausaron ese trabajo</strong> a petición de la propia agencia.</p>
+
+<p>Es el capítulo más reciente de una semana en la que las empresas de IA admitieron que sus modelos encontraron debilidades en parte del cifrado que protege internet.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Lo que evalúa la NSA:</strong> exigir autorizaciones de seguridad del gobierno (security clearances) a quienes hagan trabajo sensible de criptografía en la industria de IA, limitar la capacidad de los usuarios comerciales de IA para buscar fallas en algoritmos de cifrado y tener una "primera mirada" a cualquier hallazgo importante antes de que se publique. Reuters dice que la agencia ya compartió estas propuestas con las empresas.</li>
+  <li><strong>Las pausas:</strong> según las fuentes de Reuters, Google frenó su investigación de criptografía en noviembre y Anthropic está en pausa desde octubre. The Information había reportado antes que OpenAI también pausó, y The New York Times, que esas pausas fueron a petición de la NSA.</li>
+  <li><strong>Lo que dijeron OpenAI y Anthropic:</strong> en un comunicado del sábado afirmaron que sus modelos encontraron debilidades en parte de la criptografía de internet, que no es una amenaza inmediata para el público y que restringieron a sus modelos internos y públicos para que no busquen nuevas debilidades. También advirtieron que frenar la investigación legítima no impedirá que otros países lleguen a lo mismo.</li>
+  <li><strong>El antecedente:</strong> el miércoles, la NSA y empresas de tecnología avisaron que uno o más protocolos de cifrado importantes eran más débiles de lo que se creía. Según Reuters, eso llevó a Google y a Mozilla a acelerar su paso a formas de cifrado más avanzadas, y el bitcoin cayó con fuerza.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>No se sabe qué sistemas de cifrado están afectados.</strong> Las empresas no lo han dicho.</li>
+  <li><strong>No está confirmado si las propuestas de la NSA serán reglas formales</strong>, cómo se aplicarían ni qué dependencia las vigilaría. Reuters no lo pudo determinar.</li>
+  <li><strong>Nadie ha comentado oficialmente.</strong> La NSA, OpenAI, Anthropic y Google no respondieron a Reuters.</li>
+  <li><strong>Lo que sí reportan medios especializados:</strong> Decrypt cita al Financial Times diciendo que los hallazgos recientes no rompieron RSA-2048, uno de los cifrados más usados. Es un reporte de prensa, no una declaración de las empresas.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Tu empresa usa ese cifrado todos los días.</strong> El candado del navegador, la conexión a tu banco, la VPN y el correo dependen de protocolos como los que se mencionan. Si se debilitan, los proveedores van a actualizar, y hay que estar listos para seguirles el paso.</li>
+  <li><strong>Los cambios llegan por actualizaciones.</strong> Google y Mozilla ya están moviéndose. Los equipos y sistemas que no se actualizan son los que se quedan con el cifrado viejo.</li>
+  <li><strong>Que lo pausen en EE. UU. no significa que nadie más lo esté haciendo.</strong> Las propias empresas de IA lo dijeron: otros laboratorios en otros países pueden llegar a los mismos hallazgos.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz un inventario de dónde usas cifrado:</strong> sitio web, VPN, correo, accesos remotos, sistemas de facturación y respaldos.</li>
+  <li><strong>Actualiza navegadores, sistemas operativos y equipos de red.</strong> Los cambios de cifrado van a llegar ahí primero.</li>
+  <li><strong>Pide a tu proveedor de TI y a tu hosting que te digan qué versiones de TLS y qué algoritmos usan</strong>, y si tienen plan para cifrado poscuántico.</li>
+  <li><strong>Revisa equipos viejos que ya no reciben actualizaciones</strong>, como routers, cámaras y servidores, y define cuándo se reemplazan.</li>
+  <li><strong>Protege los respaldos con cifrado actualizado</strong> y guárdalos aparte, por si mañana alguno de esos algoritmos deja de ser seguro.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 pide una política de criptografía: saber qué cifrado usas, dónde y cómo se gestionan las llaves, y revisarlo cuando cambia el riesgo. Esta semana el riesgo cambió.</p>
+
+<p>ISO/IEC 42001 se enfoca en usar la IA con control: evaluar qué puede hacer cada modelo y poner límites. Es justo lo que hicieron OpenAI y Anthropic al restringir a sus propios modelos. En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> revisa todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: certificados, versiones de TLS, servicios abiertos, equipos sin actualizar y configuraciones riesgosas. Cada mes una persona revisa contigo el reporte, con una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor, así sabes qué actualizar primero cuando cambien las reglas del cifrado.</p>
+
+<p>Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y si tu empresa va a usar IA en su operación, en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos esos procesos con accesos limitados y responsables definidos, para bajar costos y tiempos sin abrir huecos nuevos.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" target="_blank" rel="noopener">CNBC (Reuters): NSA is weighing restrictions on AI-powered cryptography work</a></li>
+  <li><a href="https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report" target="_blank" rel="noopener">Decrypt: NSA weighs security clearances for AI cryptography research</a></li>
+  <li><a href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823" target="_blank" rel="noopener">The Block: NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work</a></li>
+</ul>
+`,
+  },
 ];
