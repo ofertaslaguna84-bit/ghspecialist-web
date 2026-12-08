@@ -993,4 +993,90 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'bcg-ia-propia-empresas-manipulada-que-hacer',
+    title: 'BCG: 1 de cada 5 empresas ya sufrió ataques a su IA',
+    h1: 'BCG: una de cada cinco empresas ya vio manipulada su propia IA. Qué hacer en la tuya',
+    description:
+      'Encuesta de BCG a 1,000 directivos: 21% ya vio manipulada su IA y 32% tuvo fugas de datos por sus herramientas de IA. Qué significa y qué hacer.',
+    ogTitle: 'BCG: los atacantes ya van contra la IA de las empresas',
+    ogDescription:
+      '21% de las empresas ya vio manipulada su propia IA y 88% encontró empleados usando IA no autorizada. Qué revisar esta semana en tu empresa.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'aws-ataques-sistemas-ia-800-por-ciento-que-hacer-empresa.html', titulo: 'AWS: ataques a sistemas de IA crecieron 800%', desc: 'El otro dato de la semana sobre ataques a la IA de las empresas.' },
+      { slug: 'nsa-frena-ia-criptografia-google-openai-anthropic-pausan-que-hacer-empresa.html', titulo: 'La NSA frena a la IA que encontró fallas en el cifrado', desc: 'Qué se sabe y qué hacer en tu empresa.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>Boston Consulting Group (BCG) publicó este 8 de diciembre una encuesta a 1,000 directivos de empresas de todo el mundo con un titular claro: <strong>los atacantes encontraron un nuevo blanco, la inteligencia artificial de las propias empresas</strong>. Una de cada cinco ya vio manipulados sus sistemas de IA.</p>
+
+<h2>Qué pasó</h2>
+
+<p>Según el comunicado de BCG y su reporte "AI Cybersecurity Risks and Defenses":</p>
+
+<ul>
+  <li><strong>21%</strong> de las organizaciones ya enfrentó manipulación de sus propios sistemas de IA, por ejemplo con inyección de instrucciones (prompt injection) o envenenamiento de datos.</li>
+  <li><strong>32%</strong> tuvo exposición de datos sensibles a través de sus propias herramientas de IA o de los flujos de datos que las alimentan.</li>
+  <li><strong>59%</strong> dice que los ataques exitosos contra su empresa aumentaron en los últimos 12 meses y <strong>80%</strong> que son más sofisticados.</li>
+  <li><strong>88%</strong> encontró empleados usando herramientas de IA que la empresa no aprobó.</li>
+  <li><strong>84%</strong> espera que las capacidades de ataque con IA más avanzadas de hoy se usen contra empresas como la suya en menos de un año.</li>
+  <li>Solo <strong>16%</strong> tiene un programa activo y con presupuesto contra ataques hechos con IA (el año pasado era 6%).</li>
+</ul>
+
+<p>BCG compara a las empresas mejor preparadas contra las del promedio: 94% tiene un inventario de toda la IA que usa (contra 75%), 67% ya probó la mayoría de sus controles de seguridad de IA (contra 31%) y 57% tiene una forma financiada y operativa de apagar un sistema de IA en marcha (contra 27%).</p>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> el tamaño de la encuesta (1,000 directivos), la fecha y las cifras de arriba, tomadas del comunicado de BCG y de medios que lo reportaron.</li>
+  <li><strong>No se sabe:</strong> el comunicado no desglosa resultados por país, industria ni tamaño de empresa. No hay cifra específica para México.</li>
+  <li><strong>Ojo con mezclar datos:</strong> en 2025 BCG reportó otra medición (60% de empresas que pudieron haber sufrido un ataque con IA). Es otra pregunta y no se debe sumar con la de este año.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Tu equipo ya usa IA, la hayas aprobado o no.</strong> Si 88% de las empresas grandes encontró IA no autorizada, en una pyme sin políticas la cifra difícilmente es menor. Cada documento pegado en un chatbot gratuito puede ser información que sale de tu control.</li>
+  <li><strong>El chatbot de WhatsApp o el agente que contesta a tus clientes también se ataca.</strong> Con inyección de instrucciones un tercero puede intentar que tu asistente revele datos, dé precios equivocados o haga algo que no debe.</li>
+  <li><strong>El problema no es usar IA, es usarla sin control.</strong> Las empresas mejor preparadas saben dónde corre su IA, qué puede tocar y cómo apagarla.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz el inventario:</strong> qué herramientas de IA usa cada área, con qué cuentas y qué datos les meten. Incluye la IA que viene dentro del software que ya pagas.</li>
+  <li><strong>Define qué IA está permitida</strong> y con qué datos. Prohíbe subir contratos, nóminas o bases de clientes a cuentas personales gratuitas.</li>
+  <li><strong>Limita lo que puede hacer cada asistente o agente:</strong> accesos de solo lectura cuando se pueda y nada de mover dinero o borrar información sin que una persona lo apruebe.</li>
+  <li><strong>Prueba tus asistentes</strong> con intentos de engaño antes de que lo haga un tercero.</li>
+  <li><strong>Ten un botón de apagado</strong> y una persona responsable de la seguridad de la IA en tu empresa.</li>
+</ol>
+
+<p>Son, en versión pyme, los cuatro pasos que recomienda BCG: verla, probarla, poder detenerla y que alguien sea responsable.</p>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO/IEC 42001 es la norma del sistema de gestión de inteligencia artificial: pide justo lo que separa a las empresas mejor preparadas de la encuesta, un inventario de la IA, evaluación de riesgos e impacto, responsables definidos y controles que se revisan. ISO 27001 cubre la seguridad de la información: quién accede a qué datos y cómo se protegen, incluidos los que se le dan a una IA.</p>
+
+<p>En GH Specialist diseñamos los procesos con IA con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura, y cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/gobernanza-ia-iso-42001.html">el diagnóstico y gobernanza de IA con ISO/IEC 42001</a> y <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos los procesos con IA de cada departamento con inventario, permisos limitados y responsables desde el primer día, para bajar costos y tiempos sin abrir huecos nuevos.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.bcg.com/press/8december2026-attackers-new-target-organizations-ai" target="_blank" rel="noopener">BCG: Attackers Have Found a New Target: Organizations' Own AI (comunicado, 8 dic 2026)</a></li>
+  <li><a href="https://www.bcg.com/publications/2026/ai-cybersecurity-risks-and-defenses" target="_blank" rel="noopener">BCG: AI Cybersecurity Risks and Defenses for Companies (reporte)</a></li>
+  <li><a href="https://runtimewire.com/article/bcg-one-in-five-companies-own-ai-manipulated" target="_blank" rel="noopener">Runtime Wire: One in five surveyed organizations reported AI manipulation, BCG finds</a></li>
+</ul>
+`,
+  },
 ];
