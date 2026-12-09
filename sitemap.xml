@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://ghspecialist.com/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
-  <url><loc>https://ghspecialist.com/blog/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://ghspecialist.com/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+  <url><loc>https://ghspecialist.com/blog/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
   <url><loc>https://ghspecialist.com/ciudades/</loc><lastmod>2026-11-02</lastmod><priority>0.9</priority></url>
   <url><loc>https://ghspecialist.com/servicios/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
   <url><loc>https://ghspecialist.com/torreon/</loc><lastmod>2026-11-30</lastmod><priority>0.85</priority></url>
@@ -10,7 +10,7 @@
   <url><loc>https://ghspecialist.com/agencia-ia-la-laguna.html</loc><lastmod>2026-11-02</lastmod><priority>0.85</priority></url>
   <url><loc>https://ghspecialist.com/automatizacion-gomez-palacio.html</loc><lastmod>2026-11-02</lastmod><priority>0.85</priority></url>
   <url><loc>https://ghspecialist.com/preguntas-frecuentes.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://ghspecialist.com/sobre-pedro.html</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://ghspecialist.com/sobre-pedro.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://ghspecialist.com/bitacora/2026-11-09-un-lunes-con-jarvis/</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://ghspecialist.com/bitacora/2026-11-08-un-domingo-con-jarvis/</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://ghspecialist.com/ciudades/cdmx/</loc><lastmod>2026-11-19</lastmod><priority>0.85</priority></url>
@@ -66,6 +66,8 @@
   <url><loc>https://ghspecialist.com/servicios/crm-kommo/tijuana/</loc><lastmod>2026-11-19</lastmod><priority>0.88</priority></url>
   <url><loc>https://ghspecialist.com/servicios/crm-kommo/torreon/</loc><lastmod>2026-11-19</lastmod><priority>0.88</priority></url>
   <url><loc>https://ghspecialist.com/servicios/crm-kommo/zapopan/</loc><lastmod>2026-11-19</lastmod><priority>0.88</priority></url>
+  <url><loc>https://ghspecialist.com/blog/renders-3d-para-vender-sobre-plano-diciembre-2026.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ghspecialist.com/blog/bcg-ia-propia-empresas-manipulada-que-hacer.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/blog/como-vender-un-desarrollo-de-vivienda-rapido-diciembre-2026.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/blog/nsa-frena-ia-criptografia-google-openai-anthropic-pausan-que-hacer-empresa.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/blog/cuanto-gana-para-que-le-presten-infonavit-diciembre-2026.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
@@ -266,7 +268,7 @@
   <url><loc>https://ghspecialist.com/servicios/constructoras-desarrolladoras.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/servicios/crm-inmobiliarias.html</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/servicios/crm-kommo.html</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://ghspecialist.com/servicios/gobernanza-ia-iso-42001.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ghspecialist.com/servicios/gobernanza-ia-iso-42001.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/servicios/growth-difusiones.html</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/servicios/paquetes-seo-geo.html</loc><lastmod>2026-11-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://ghspecialist.com/servicios/pauta-omnicanal.html</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
@@ -283,8 +285,4 @@
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://ghspecialist.com/blog/mitad-empresas-grandes-mexico-usa-ia-banxico.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://ghspecialist.com/blog/pymes-mexico-47-usa-ia-solo-11-avanzado.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://ghspecialist.com/blog/cisa-herramientas-ia-atacan-redes-gobierno-que-hacer-empresa.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://ghspecialist.com/blog/bcg-ia-propia-empresas-manipulada-que-hacer.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 </urlset>
