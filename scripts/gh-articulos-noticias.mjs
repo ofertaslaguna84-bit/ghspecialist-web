@@ -1079,4 +1079,82 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'nestle-hackers-piden-80-millones-dolares-que-hacer-empresa',
+    title: 'Hackers piden 80 mdd a Nestlé: qué hacer en tu empresa',
+    h1: 'Hackers dicen haber robado 51 GB a Nestlé y piden 80 millones de dólares. Qué hacer en tu empresa',
+    description:
+      'Nestlé investiga un posible ciberataque: un grupo dice tener 360,000 archivos y pide 80 mdd en cripto. Qué se sabe y qué revisar en tu empresa.',
+    ogTitle: 'Nestlé investiga un posible robo de datos y una extorsión de 80 mdd',
+    ogDescription:
+      'El grupo Emperador dice tener 51 GB de archivos de Nestlé y dio plazo hasta cerca del 26 de diciembre. Qué se sabe, qué no y qué hacer en tu empresa.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'bcg-ia-propia-empresas-manipulada-que-hacer.html', titulo: 'BCG: 1 de cada 5 empresas ya sufrió ataques a su IA', desc: 'La encuesta de la semana sobre ataques a la IA de las empresas.' },
+      { slug: 'aws-ataques-sistemas-ia-800-por-ciento-que-hacer-empresa.html', titulo: 'AWS: ataques a sistemas de IA crecieron 800%', desc: 'Otro dato de la semana sobre ataques a empresas.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>Nestlé, la empresa de alimentos más grande del mundo, confirmó que <strong>investiga "indicios de un incidente de ciberseguridad"</strong> después de que un grupo de hackers dijo haberle robado información y le pidió <strong>80 millones de dólares</strong> en criptomonedas para no publicarla. La noticia la dio la agencia AFP el 7 de diciembre de 2026 y la retomaron Bloomberg y otros medios.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li>Un grupo que se hace llamar <strong>Emperador</strong> dijo el domingo 6 de diciembre que tiene unos <strong>360,000 archivos, 51 GB</strong> de información de Nestlé, y publicó muestras.</li>
+  <li>Pide <strong>80 millones de dólares</strong> pagaderos en Bitcoin o Monero y puso una cuenta regresiva de 20 días: amenaza con publicar los datos <strong>alrededor del 26 de diciembre</strong>.</li>
+  <li>Nestlé dijo que contrató a expertos externos en ciberseguridad para evaluar "la naturaleza y el alcance" del incidente y que, por ahora, <strong>no ha identificado impacto en sus operaciones</strong>, que siguen normales.</li>
+  <li>Según Decrypt, que cita a Bloomberg, al mismo grupo se le atribuye el ataque a Holcim del mes pasado.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> que Nestlé investiga, que contrató especialistas externos y que dice que su operación sigue normal. Las cifras del robo y del rescate son lo que afirma el grupo, reportado por los sitios de monitoreo FrenchBreaches y Cyberattaque.org.</li>
+  <li><strong>No se sabe:</strong> si el robo es real ni de qué tamaño. Los propios sitios de monitoreo dicen que la reclamación está por confirmarse y que hay que tomarla con cautela. Tampoco se sabe qué datos serían (clientes, empleados, proveedores) ni si Nestlé piensa negociar.</li>
+  <li><strong>No hay información</strong> de que la filial de México esté afectada.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>El negocio de los hackers ya no es solo cifrar tus equipos, es robar y amenazar con publicar.</strong> Aunque tu operación siga funcionando, la extorsión llega igual: contratos, nóminas, listas de clientes y precios en manos de otros.</li>
+  <li><strong>Si le pasa a una empresa con equipos de seguridad propios, a una pyme sin vigilancia le puede pasar más fácil.</strong> Y a ti no te van a pedir 80 millones: te van a pedir una cifra que duela pero que se pueda pagar.</li>
+  <li><strong>Eres proveedor o cliente de alguien.</strong> Cuando roban a una empresa grande, también salen los correos, cotizaciones y datos de sus proveedores. Tu información puede estar en un robo que no fue a ti.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Revisa qué tienes expuesto a internet:</strong> accesos remotos, paneles de administración, correos y contraseñas filtradas de tu dominio.</li>
+  <li><strong>Activa la verificación en dos pasos</strong> en correo, banca, nube y en cualquier acceso remoto, empezando por Dirección y Administración.</li>
+  <li><strong>Ten respaldos fuera de tu red</strong> y prueba que se pueden restaurar. Un respaldo que nunca se probó no es respaldo.</li>
+  <li><strong>Separa la información delicada:</strong> quién puede ver nóminas, contratos y bases de clientes, y quién no.</li>
+  <li><strong>Escribe qué harías si mañana te llega una extorsión:</strong> a quién llamas, quién decide, cómo avisas a clientes y qué dice la ley de protección de datos.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información: obliga a saber qué información tienes, quién accede a ella, cómo se respalda y qué se hace ante un incidente. Es justo lo que decide si un robo como este se queda en un susto o se vuelve una crisis. ISO/IEC 42001 hace lo mismo con la inteligencia artificial: qué IA usa la empresa, con qué datos y con qué controles, para que la IA no se vuelva otra puerta de salida de información.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: puertos abiertos, contraseñas filtradas, correos falsos a nombre de tu dominio y fallas conocidas. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/gobernanza-ia-iso-42001.html">el diagnóstico y gobernanza de IA con ISO/IEC 42001</a> y <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, con permisos limitados y responsables desde el primer día, para bajar costos y tiempos sin abrir huecos nuevos.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/" target="_blank" rel="noopener">BNN Bloomberg (AFP): Hackers demand US$80M after possible cyberattack on Nestlé (7 dic 2026)</a></li>
+  <li><a href="https://www.cp24.com/news/world/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/" target="_blank" rel="noopener">CP24 (AFP): Nestlé probing possible cyberattack after hackers demand US$80M</a></li>
+  <li><a href="https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero" target="_blank" rel="noopener">Decrypt: Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero</a></li>
+</ul>
+`,
+  },
 ];
