@@ -1157,4 +1157,84 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'ataques-ia-sistemas-desempleo-17-estados-eeuu-que-hacer-empresa',
+    title: 'Ataques con IA tumban portales en 17 estados de EE.UU.',
+    h1: 'Ataques que se sospecha usan IA golpean los sistemas de desempleo de 17 estados de EE.UU. Qué hacer en tu empresa',
+    description:
+      'Al menos 17 estados de EE.UU. sufrieron ataques a sus sistemas de desempleo y 7 apagaron sus portales. Qué se sabe, qué no y qué revisar en tu empresa.',
+    ogTitle: 'Ataques que se atribuyen a la IA golpean 17 sistemas estatales de desempleo en EE.UU.',
+    ogDescription:
+      'Desde el 4 de diciembre, al menos 7 estados apagaron sus portales de desempleo. Hay investigación criminal. Qué se sabe, qué no y qué hacer en tu empresa.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'nestle-hackers-piden-80-millones-dolares-que-hacer-empresa.html', titulo: 'Hackers piden 80 mdd a Nestlé: qué hacer en tu empresa', desc: 'La extorsión de la semana a una empresa global.' },
+      { slug: 'aws-ataques-sistemas-ia-800-por-ciento-que-hacer-empresa.html', titulo: 'AWS: ataques a sistemas de IA crecieron 800%', desc: 'Otro dato de la semana sobre ataques a empresas.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>Desde el viernes 4 de diciembre de 2026, los sistemas de seguro de desempleo de <strong>al menos 17 estados de Estados Unidos</strong> han recibido ataques informáticos, y <strong>al menos 7 tuvieron que apagar sus portales</strong>. Un funcionario de un estado afectado le dijo a la agencia AP que se trata de ataques hechos con inteligencia artificial. El Departamento del Trabajo de EE.UU. dijo que ya hay una investigación criminal en curso.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li>Según AP, el miércoles 9 de diciembre por la noche había <strong>9 estados con avisos de falla</strong> en sus portales de desempleo: Kansas, Maryland, Misuri, Nueva Jersey, Pensilvania, Carolina del Sur, Dakota del Sur, Texas y Wisconsin. El jueves 10, StateScoop confirmó que <strong>7 seguían fuera de línea</strong>.</li>
+  <li>Maryland desconectó su sistema BEACON "en respuesta a un incidente de ciberseguridad, para proteger los datos de los usuarios" y por ahora <strong>no acepta solicitudes nuevas</strong>. El gobernador Wes Moore confirmó en X que varios estados tienen fallas.</li>
+  <li>La Comisión de la Fuerza Laboral de Texas confirmó un "incidente cibernético" y dijo que los pagos siguen. Wisconsin dijo que apagó su portal temporalmente y que sigue procesando solicitudes.</li>
+  <li>El funcionario citado por AP habló de <strong>picos de solicitudes a nombre de personas fallecidas</strong> y de un número inusual de <strong>cambios de correo y de cuenta bancaria</strong> de los beneficiarios. Es decir, el objetivo parece ser cobrar apoyos ajenos.</li>
+  <li>Días antes, el FBI había advertido que los hackers ya usan agentes de IA para atacar a gobiernos y empresas.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> que hay al menos 17 estados afectados y al menos 7 portales apagados, que Maryland y Texas lo reconocen como incidente de ciberseguridad y que el Departamento del Trabajo abrió una investigación criminal.</li>
+  <li><strong>No está confirmado:</strong> que los ataques se hayan hecho con IA. Ese dato viene de un funcionario que habló sin autorización y sin dar su nombre. Los avisos oficiales de Maryland y Texas solo dicen "incidente". Tampoco está confirmado el fraude con nombres de fallecidos: TNW aclara que no lo pudo verificar.</li>
+  <li><strong>No se sabe:</strong> quién está detrás, si los ataques están coordinados ni cuánta información se llevaron.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>El ataque no fue para tumbar el sistema, fue para cambiar datos y cobrar.</strong> Lo mismo puede pasarle a tu nómina, a tus proveedores o a tus cuentas por pagar: alguien entra con una cuenta robada, cambia la CLABE de un proveedor y el dinero se va a otro lado.</li>
+  <li><strong>Con IA, un solo atacante prueba miles de cuentas y contraseñas en horas.</strong> Lo que antes requería un equipo ahora lo hace un programa que no se cansa.</li>
+  <li><strong>Si un gobierno con equipos de seguridad tuvo que apagar sus portales, una pyme sin vigilancia es más fácil.</strong> Y en México muchas empresas todavía cambian cuentas bancarias de proveedores con un simple correo.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Nunca cambies una cuenta bancaria por correo.</strong> Cualquier cambio de CLABE de un proveedor o empleado se confirma por llamada a un número que ya tenías.</li>
+  <li><strong>Activa la verificación en dos pasos</strong> en correo, banca, nómina y en el portal de tus clientes o empleados.</li>
+  <li><strong>Pon alertas a los cambios de datos sensibles:</strong> correo, teléfono y cuenta bancaria. Que llegue un aviso al titular y a alguien de Administración.</li>
+  <li><strong>Revisa qué contraseñas de tu dominio andan filtradas</strong> y obliga a cambiarlas.</li>
+  <li><strong>Ten escrito qué haces si tienes que apagar un sistema:</strong> quién decide, cómo sigues operando y cómo avisas a clientes y empleados.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información: obliga a saber qué datos tienes, quién puede cambiarlos, cómo se detecta un cambio raro y qué se hace ante un incidente. Es justo lo que separa un intento de fraude que se detecta a tiempo de uno que se descubre cuando el dinero ya se fue. ISO/IEC 42001 hace lo mismo con la inteligencia artificial: qué IA usa la empresa, con qué datos y con qué controles, ahora que los atacantes también usan IA.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: puertos abiertos, contraseñas filtradas, correos falsos a nombre de tu dominio y fallas conocidas. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/gobernanza-ia-iso-42001.html">el diagnóstico y gobernanza de IA con ISO/IEC 42001</a> y <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, con permisos limitados y responsables desde el primer día, para bajar costos y tiempos sin abrir huecos nuevos.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/" target="_blank" rel="noopener">StateScoop: At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI (10 dic 2026)</a></li>
+  <li><a href="https://www.yahoo.com/news/us/articles/outages-impacting-multiple-state-unemployment-055300791.html" target="_blank" rel="noopener">CBS/AP en Yahoo News: Suspected AI cyberattacks hit state unemployment websites</a></li>
+  <li><a href="https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline" target="_blank" rel="noopener">TNW: AI attacks hit 17 US states' unemployment systems, an official tells AP</a></li>
+  <li><a href="https://www.wbaltv.com/article/maryland-beacon-unemployment-portal-offline-cyberattack/74662513" target="_blank" rel="noopener">WBAL-TV: Maryland's unemployment portal goes offline in nationwide cyberattack</a></li>
+</ul>
+`,
+  },
 ];
