@@ -1237,4 +1237,82 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'microsoft-parche-urgente-iis-servidores-windows-hackeados-que-hacer',
+    title: 'Parche urgente de Microsoft: 3,000 servidores hackeados',
+    h1: 'Microsoft saca un parche de emergencia para IIS: más de 3,000 servidores Windows ya fueron atacados. Qué hacer en tu empresa',
+    description:
+      'Microsoft lanzó un parche fuera de calendario para una falla de IIS en Windows Server que ya se explota en más de 3,000 servidores. Qué revisar hoy.',
+    ogTitle: 'Parche de emergencia de Microsoft: más de 3,000 servidores Windows atacados por una falla de IIS',
+    ogDescription:
+      'La falla CVE-2026-105519 de IIS ya se explota. Huntress detectó ataques en 3,004 servidores de 2,724 organizaciones. Qué se sabe, qué no y qué hacer.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'ataques-ia-sistemas-desempleo-17-estados-eeuu-que-hacer-empresa.html', titulo: 'Ataques con IA tumban portales en 17 estados de EE.UU.', desc: 'Otro golpe de la semana a sistemas expuestos a internet.' },
+      { slug: 'nestle-hackers-piden-80-millones-dolares-que-hacer-empresa.html', titulo: 'Hackers piden 80 mdd a Nestlé: qué hacer en tu empresa', desc: 'La extorsión de la semana a una empresa global.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>Microsoft publicó una <strong>actualización de emergencia, fuera de su calendario normal</strong>, para una falla de <strong>IIS (Internet Information Services)</strong>, el servidor web que viene con Windows Server. La falla, registrada como <strong>CVE-2026-105519</strong>, ya se está explotando: la firma de seguridad Huntress detectó ataques en <strong>3,004 servidores de 2,724 organizaciones</strong>.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li>Según Reuters, citado por El País, Microsoft anunció el <strong>10 de diciembre de 2026</strong> una actualización extraordinaria para esta falla, porque los detalles técnicos ya eran públicos y había ataques activos. Pidió instalarla cuanto antes, empezando por los servidores expuestos a internet y los que corren aplicaciones delicadas.</li>
+  <li>Huntress reportó la explotación en 3,004 servidores de 2,724 organizaciones, con corte del jueves 10 de diciembre. Varios medios especializados reportan que un día antes la cifra era de 2,261 servidores.</li>
+  <li>En los servidores atacados se encontraron <strong>robo de contraseñas, programas para minar criptomonedas</strong> y otros componentes que permiten seguir dentro. Medios especializados que citan a Huntress reportan además <strong>webshells</strong> (puertas traseras) en carpetas de IIS que siguen funcionando aunque se reinicie el servicio.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> que la falla existe, que Microsoft ya tiene parche y que se está explotando en miles de servidores.</li>
+  <li><strong>No está confirmado:</strong> la lista exacta de versiones de Windows afectadas ni los números de actualización (KB). Algunos medios publican números de KB, pero solo una fuente los da: hay que tomarlos de la página oficial de Microsoft, enlazada abajo.</li>
+  <li><strong>No se sabe:</strong> quién está detrás ni cuántos servidores hay en total. Huntress solo cuenta los que ve con su monitoreo, así que la cifra real puede ser mayor. No hay reportes específicos de México.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Muchas empresas en México tienen un Windows Server en la oficina</strong> con su sistema contable, su ERP, su intranet o un portal para clientes, y nadie revisa si tiene las actualizaciones al día.</li>
+  <li><strong>Parchar no basta si ya entraron.</strong> Si el atacante dejó una puerta trasera antes del parche, sigue adentro. Hay que revisar, no solo actualizar.</li>
+  <li><strong>El daño no se ve.</strong> Un minero de criptomonedas solo hace lento al servidor; el robo de contraseñas no hace ruido. Te enteras cuando usan esas contraseñas contra tu correo, tu banca o tu nómina.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Pregúntale hoy a tu área de sistemas o a tu proveedor</strong> si tienen algún Windows Server con IIS y si está expuesto a internet.</li>
+  <li><strong>Instala la actualización de emergencia</strong> desde la página oficial de Microsoft y reinicia el servidor.</li>
+  <li><strong>Revisa si ya entraron:</strong> archivos nuevos en las carpetas de IIS, uso de procesador anormalmente alto y peticiones raras en los registros.</li>
+  <li><strong>Cambia las contraseñas</strong> de las cuentas que se usan en ese servidor, sobre todo las de administrador.</li>
+  <li><strong>Si no tiene por qué estar en internet, sácalo de internet.</strong> Un servidor interno no necesita estar expuesto al mundo.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información: obliga a tener un inventario de equipos, un proceso para aplicar actualizaciones a tiempo y un plan para cuando hay un incidente. Con eso, una alerta como esta se atiende en horas y no cuando el servidor ya está comprometido. ISO/IEC 42001 hace lo mismo con la inteligencia artificial: qué IA usa la empresa, con qué datos y con qué controles, ahora que los atacantes también automatizan sus ataques.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: puertos y servidores abiertos, fallas conocidas como esta, contraseñas filtradas y correos falsos a nombre de tu dominio. Cuando sale una alerta urgente te avisamos qué equipo tuyo está en riesgo. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/gobernanza-ia-iso-42001.html">el diagnóstico y gobernanza de IA con ISO/IEC 42001</a> y <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, con permisos limitados y responsables desde el primer día, para bajar costos y tiempos sin abrir huecos nuevos.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519" target="_blank" rel="noopener">Microsoft Security Response Center: CVE-2026-105519 (versiones afectadas y actualizaciones)</a></li>
+  <li><a href="https://www.elpais.com.co/mundo/alerta-mundial-por-ciberataque-hackers-vulneran-miles-de-servidores-windows-y-microsoft-lanza-parche-de-emergencia-1159.html" target="_blank" rel="noopener">El País (Colombia): Hackers vulneran miles de servidores Windows y Microsoft lanza parche de emergencia (11 dic 2026)</a></li>
+  <li><a href="https://thecyberthrone.in/2026/12/11/microsoft-releases-emergency-out-of-band-update-for-cve-2026-105519/" target="_blank" rel="noopener">The Cyber Throne: Microsoft Releases Emergency Out-of-Band Update for CVE-2026-105519</a></li>
+  <li><a href="https://www.archyde.com/microsoft-emergency-security-update-fixes-critical-iis-vulnerability-exploited-on-windows-servers/" target="_blank" rel="noopener">Archyde: Microsoft emergency security update fixes critical IIS vulnerability exploited on Windows servers</a></li>
+</ul>
+`,
+  },
 ];
