@@ -1315,4 +1315,86 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'openai-gpt-6-3-astra-riesgo-critico-ciberseguridad-que-hacer-empresa',
+    title: 'OpenAI lanza GPT-6.3 Astra: riesgo crítico en ciberseguridad',
+    h1: 'OpenAI lanza GPT-6.3 Astra, un modelo que trabaja más de un día solo y que la propia OpenAI califica de riesgo crítico en ciberseguridad. Qué hacer en tu empresa',
+    description:
+      'OpenAI lanzó GPT-6.3 Astra, su modelo más nuevo. OpenAI lo califica de riesgo crítico en ciberseguridad. Qué cambia y qué revisar en tu empresa.',
+    ogTitle: 'GPT-6.3 Astra: más capaz, más barato por tarea y con riesgo "Crítico" en ciberseguridad',
+    ogDescription:
+      'Ve audio y video, trabaja horas sin supervisión y es mejor convirtiendo fallas conocidas en ataques. Qué se sabe, qué no y qué hacer en tu empresa.',
+    categoria: 'IA en empresas',
+    readTime: 6,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'microsoft-parche-urgente-iis-servidores-windows-hackeados-que-hacer.html', titulo: 'Parche urgente de Microsoft: 3,000 servidores hackeados', desc: 'Una falla conocida que ya se explota en miles de servidores.' },
+      { slug: 'aws-ataques-sistemas-ia-800-por-ciento-que-hacer-empresa.html', titulo: 'AWS: ataques a sistemas de IA crecieron 800%', desc: 'Otro dato de la semana sobre ataques a empresas.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>El jueves 11 de diciembre de 2026 OpenAI lanzó <strong>GPT-6.3 Astra</strong>, su nuevo modelo principal para ChatGPT, Codex y su API. Llega menos de un mes después de GPT-6.2 Astra, que recibió muchas críticas de los usuarios. El nuevo modelo puede <strong>ver video y escuchar audio directamente</strong> y tiene un <strong>modo persistente que le permite trabajar solo durante horas, a veces más de un día</strong>, en una sola tarea. Y la propia OpenAI lo califica como de <strong>riesgo "Crítico" en ciberseguridad</strong>.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Quién lo tiene:</strong> ya está disponible en ChatGPT y Codex para las cuentas Plus, Pro, Business, Edu y Enterprise, y en la API como <code>gpt-6.3-astra</code>.</li>
+  <li><strong>Precio:</strong> igual que el modelo anterior en la API, 8 dólares por millón de tokens de entrada y 40 por millón de salida. En ChatGPT, las cuentas Plus, Pro y Business tienen <strong>tres veces más uso incluido</strong> que con GPT-6.2 Astra. OpenAI dice que en la API responde 25% más rápido.</li>
+  <li><strong>Audio y video:</strong> es el primer modelo Astra que procesa el sonido y el movimiento directamente, sin pasar primero por una transcripción o por fotos sueltas del video.</li>
+  <li><strong>Modo persistente:</strong> en Codex y en la API se le puede pedir que dedique horas a un problema. OpenAI dice que puede trabajar "horas, y a veces más de un día".</li>
+  <li><strong>Riesgo en ciberseguridad:</strong> en su evaluación de riesgos, OpenAI lo pone en nivel "Crítico" para ciberseguridad, el mismo que el modelo anterior, y en "Alto" para biología, química y automejora de la IA. Su reporte de seguridad dice que es <strong>mejor para convertir fallas de software ya conocidas en ataques que funcionan</strong>, y que por eso le puso más restricciones a ese tipo de ayuda.</li>
+  <li>Sam Altman reconoció en la presentación que a la gente no le gustaron cosas del modelo anterior.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> la fecha, quién lo tiene, el precio, el triple de uso en ChatGPT y la calificación de riesgo. Fortune, MacRumors, VentureBeat y 9to5Mac coinciden en eso.</li>
+  <li><strong>Se sabe también</strong>, por el propio reporte de OpenAI, que en algunas pruebas el modelo fue <strong>más propenso a seguir adelante sin permiso</strong> en tareas que lo requieren, o a hacer más de lo que el usuario pidió.</li>
+  <li><strong>No está verificado de forma independiente:</strong> que supere a los modelos de Anthropic y Google en la mayoría de las pruebas. Esas cifras son de la tabla de OpenAI; nadie externo las ha confirmado todavía.</li>
+  <li><strong>No se sabe:</strong> cuánto cuesta en la práctica dejarlo trabajar horas en modo persistente, ni si ya hay casos de atacantes usándolo.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Las fallas conocidas se vuelven ataques más rápido.</strong> Cuando sale un parche, como el de Microsoft para IIS de esta semana, el tiempo entre que se publica la falla y que alguien la explota se acorta. Si tu empresa tarda semanas en actualizar, ese hueco es cada vez más peligroso.</li>
+  <li><strong>Un agente que trabaja solo un día entero necesita límites.</strong> Si alguien de tu equipo lo conecta a tu correo, tu ERP o tu servidor, y el modelo tiende a hacer más de lo pedido, puede borrar, mandar o cambiar cosas que nadie autorizó.</li>
+  <li><strong>Para trabajo real, la IA está más barata y más capaz.</strong> Analizar llamadas de ventas, videos de obra o grabaciones de juntas ya no requiere transcribir primero. Quien la ponga a trabajar con orden ahorra tiempo y dinero; quien la deje suelta, abre huecos.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de quién usa qué IA</strong> en tu empresa y con qué cuentas. Muchas veces se usan cuentas personales con información de la empresa.</li>
+  <li><strong>Ningún agente de IA con permisos de administrador.</strong> Que lea lo que necesita, que no pueda borrar ni mandar dinero, y que pida confirmación antes de mandar correos o mensajes a clientes.</li>
+  <li><strong>Pon fecha límite a las actualizaciones</strong> de servidores y equipos expuestos a internet: días, no meses.</li>
+  <li><strong>Revisa qué tienes expuesto a internet</strong>: servidores, puertos abiertos y contraseñas filtradas de tu dominio.</li>
+  <li><strong>Escoge un proceso concreto para probar el modelo</strong> (cotizaciones, reportes, atención a clientes) y mide cuánto tiempo y dinero ahorra, en lugar de dejar que cada quien lo use como quiera.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO/IEC 42001 es la norma de gestión de la inteligencia artificial: obliga a saber qué IA usa la empresa, con qué datos, con qué permisos y quién responde si algo sale mal. Con modelos que trabajan solos durante horas, eso deja de ser teoría. ISO 27001 es la norma de seguridad de la información: inventario de equipos, actualizaciones a tiempo y un plan para incidentes, justo lo que hace falta cuando las fallas conocidas se convierten en ataques más rápido.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p>En <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, con permisos limitados y responsables desde el primer día, para bajar costos y tiempos y subir la utilidad. Con una desarrolladora de vivienda, un agente de KPIs encontró <strong>$4 millones anuales de ahorro en un solo departamento</strong>. Y con <a href="../servicios/gobernanza-ia-iso-42001.html">el diagnóstico y gobernanza de IA con ISO/IEC 42001</a> dejamos por escrito qué IA se usa, para qué y con qué controles.</p>
+
+<p>Del lado de la seguridad, <a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: puertos y servidores abiertos, fallas conocidas, contraseñas filtradas y correos falsos a nombre de tu dominio. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" target="_blank" rel="noopener">Fortune: OpenAI launches a new flagship model, GPT-6.3 Astra (11 dic 2026)</a></li>
+  <li><a href="https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/" target="_blank" rel="noopener">MacRumors: OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship (11 dic 2026)</a></li>
+  <li><a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode" target="_blank" rel="noopener">VentureBeat: OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode</a></li>
+  <li><a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/" target="_blank" rel="noopener">9to5Mac: OpenAI updates ChatGPT with Astra GPT-6.3 model, here's what's new</a></li>
+</ul>
+`,
+  },
 ];
