@@ -1397,4 +1397,87 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'francia-tesoro-ciberataque-falla-microsoft-que-hacer-empresa',
+    title: 'Hackean el Tesoro de Francia por una falla de Microsoft',
+    h1: 'Hackean el Tesoro de Francia por una falla crítica de Microsoft y el ministerio desconecta servicios. Qué hacer en tu empresa',
+    description:
+      'Un atacante entró al Tesoro de Francia por una falla reciente de Microsoft. El ministerio apagó servicios. Qué se sabe, qué no y qué revisar en tu empresa.',
+    ogTitle: 'El Tesoro de Francia apaga servicios tras un ataque por una falla de Microsoft',
+    ogDescription:
+      'Entraron en una noche por una falla reciente y crítica. El ministerio no dice cuál ni si se llevaron datos. Qué revisar en tu empresa esta semana.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 5,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'microsoft-parche-urgente-iis-servidores-windows-hackeados-que-hacer.html', titulo: 'Parche urgente de Microsoft: 3,000 servidores hackeados', desc: 'La falla de Microsoft que se explotó esa misma semana.' },
+      { slug: 'openai-gpt-6-3-astra-riesgo-critico-ciberseguridad-que-hacer-empresa.html', titulo: 'GPT-6.3 Astra: riesgo crítico en ciberseguridad', desc: 'Por qué las fallas conocidas se vuelven ataques más rápido.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>El Ministerio de Economía de Francia informó que la <strong>Dirección General del Tesoro</strong> sufrió un ciberataque. En la noche del 9 al 10 de diciembre de 2026, un atacante <strong>aprovechó una falla crítica y reciente en una aplicación de Microsoft</strong> para entrar a su sistema de información. Como medida preventiva, el ministerio <strong>desconectó varios servicios</strong> mientras dura la investigación. El comunicado oficial tiene fecha del 11 de diciembre y se difundió el sábado 12.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Quién:</strong> la Dirección General del Tesoro, la oficina del gobierno francés que lleva la previsión económica, la política financiera del Estado y el financiamiento de la deuda pública.</li>
+  <li><strong>Cómo entraron:</strong> según el comunicado N°1323 del ministerio, un actor malicioso explotó "una falla crítica reciente ligada a una aplicación de Microsoft".</li>
+  <li><strong>Qué hizo el ministerio:</strong> tomó medidas de defensa y sacó de línea algunos servicios "de manera preventiva, durante las investigaciones". Sus equipos trabajan con las áreas de seguridad informática del gobierno para hacer el diagnóstico y restablecer todo lo antes posible.</li>
+  <li><strong>Qué servicios se apagaron:</strong> el ministerio no los enlista. El medio francés Génération NT reporta que se afectaron las herramientas de apoyo a empresas exportadoras y el envío de previsiones financieras a los gabinetes ministeriales; ese detalle es del medio, no del comunicado.</li>
+  <li><strong>El contexto:</strong> es el segundo caso en Bercy, la sede del ministerio, en pocos meses. La autoridad fiscal francesa (DGFiP) fue atacada durante el verano, y el 10 de diciembre la autoridad de protección de datos (CNIL) hizo público un requerimiento formal a esa dependencia.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> la fecha de la intrusión, que la puerta de entrada fue una falla reciente de Microsoft y que hay servicios apagados. Todo eso está en el comunicado oficial.</li>
+  <li><strong>No se sabe qué producto de Microsoft fue.</strong> El ministerio no lo nombra ni da un número de falla. Esa misma semana Microsoft sacó un parche de emergencia para su servidor web IIS, pero <strong>nadie ha confirmado que sea la misma falla</strong>.</li>
+  <li><strong>No se sabe si se llevaron información.</strong> El comunicado no habla de robo de datos. Los medios franceses reportan que no hay robo confirmado, pero que tampoco se puede descartar.</li>
+  <li><strong>No se sabe quién fue.</strong> Ningún grupo se ha atribuido el ataque.</li>
+  <li><strong>Sin relación confirmada con el ataque al fisco:</strong> según L'Informatique, el ministerio no establece ningún vínculo técnico entre este caso y los de la DGFiP.</li>
+  <li><strong>No hay fecha</strong> para que los servicios vuelvan a funcionar.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Usas el mismo software.</strong> Windows, servidores de Microsoft, correo y aplicaciones de oficina están en casi todas las empresas de México. Una falla "reciente y crítica" te toca igual que a un ministerio.</li>
+  <li><strong>El atacante entró en días, no en meses.</strong> La falla era reciente y ya la estaban usando. Si en tu empresa las actualizaciones se instalan "cuando haya tiempo", ese es el hueco.</li>
+  <li><strong>Apagar para contener cuesta.</strong> El Tesoro francés prefirió desconectar servicios antes que dejar que el atacante se moviera por la red. Pregúntate cuánto te cuesta un día sin tu sistema de facturación, tu ERP o tu correo, y si alguien sabe qué apagar primero.</li>
+  <li><strong>Un segundo incidente pesa más.</strong> Después del ataque al fisco, la autoridad de datos ya le había llamado la atención al ministerio. En México, un incidente con datos de clientes o empleados también trae obligaciones ante la ley de protección de datos.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de lo que tienes expuesto a internet:</strong> servidores, accesos remotos, páginas, correo. No se puede actualizar a tiempo lo que no sabes que tienes.</li>
+  <li><strong>Instala los parches críticos de Microsoft de diciembre</strong> en servidores y equipos, empezando por los que dan a internet. Pon plazo en días.</li>
+  <li><strong>Separa tu red.</strong> Que entrar a un servidor no le dé al atacante paso libre a contabilidad, nómina o respaldos.</li>
+  <li><strong>Escribe un plan de una hoja:</strong> quién decide desconectar, qué se apaga primero, a quién se le avisa y cómo se sigue trabajando mientras tanto.</li>
+  <li><strong>Prueba un respaldo.</strong> Restaura un archivo o una base de datos de verdad; un respaldo que nunca se ha probado no cuenta.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información. Pide justo lo que este caso pone a prueba: inventario de equipos y sistemas, actualizaciones con plazo, redes separadas y un plan de respuesta a incidentes que diga quién hace qué. ISO/IEC 42001 es la norma de gestión de la inteligencia artificial: obliga a saber qué IA usa la empresa, con qué datos y con qué permisos, algo que importa cada vez más ahora que los atacantes también usan IA para encontrar y explotar fallas más rápido.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: puertos y servidores abiertos, fallas conocidas sin parchar, contraseñas filtradas y correos falsos a nombre de tu dominio. Cuando sale una falla crítica como la de esta semana, sabes el mismo día si te toca. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, con permisos limitados y responsables desde el primer día, para bajar costos y tiempos y subir la utilidad.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/" target="_blank" rel="noopener">Ministerio de Economía de Francia: Accès illégitime au système d'information de la direction générale du Trésor (comunicado N°1323, 11 dic 2026)</a></li>
+  <li><a href="https://www.linformatique.org/cyberattaque-direction-generale-tresor-faille-microsoft/" target="_blank" rel="noopener">L'Informatique: La direction générale du Trésor visée par une cyberattaque (12 dic 2026)</a></li>
+  <li><a href="https://generation-nt.com/actualites/fisc-bercy-cyberattaque-intrusion-faille-microsoft-2085970" target="_blank" rel="noopener">Génération NT: Nouvelle intrusion informatique à Bercy, une faille Microsoft en cause (12 dic 2026)</a></li>
+</ul>
+`,
+  },
 ];
