@@ -1480,4 +1480,85 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'ryanair-apexx-proveedor-pagos-hackeo-500-mil-pasajeros-que-hacer-empresa',
+    title: 'Hackean a un proveedor de Ryanair: 500 mil pasajeros',
+    h1: 'Hackean al proveedor de pagos de Ryanair y quedan expuestos los datos de 500 mil pasajeros. Qué revisar con tus proveedores',
+    description:
+      'Entraron a APEXX, proveedor de pagos de Ryanair, y se expusieron datos de 500 mil pasajeros. Qué se sabe, qué no y qué revisar con tus proveedores.',
+    ogTitle: 'A Ryanair no la hackearon: hackearon a su proveedor de pagos',
+    ogDescription:
+      'Datos de 500 mil pasajeros expuestos por una falla en un tercero. Qué pedirle esta semana a los proveedores que guardan datos de tus clientes.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 5,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'francia-tesoro-ciberataque-falla-microsoft-que-hacer-empresa.html', titulo: 'Hackean el Tesoro de Francia por una falla de Microsoft', desc: 'Otro ataque de la misma semana, por una falla sin parchar.' },
+      { slug: 'nestle-hackers-piden-80-millones-dolares-que-hacer-empresa.html', titulo: 'Nestlé: hackers piden 80 millones de dólares', desc: 'Qué pasa cuando los datos robados se usan para extorsionar.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>La aerolínea irlandesa Ryanair confirmó el 11 de diciembre de 2026 que un ataque a <strong>APEXX, su proveedor externo de pagos</strong>, expuso datos personales de <strong>alrededor de 500,000 pasajeros</strong>. Los sistemas de Ryanair no fueron vulnerados: la información salió de la base de datos del proveedor. La aerolínea dejó de procesar pagos con APEXX y limitó los cambios en línea a las reservaciones afectadas.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Por dónde entraron:</strong> según los avisos que Ryanair mandó a sus clientes y que revisó BleepingComputer, un tercero no autorizado accedió a la base de datos de APEXX alrededor del 3 de diciembre de 2026.</li>
+  <li><strong>Qué datos se expusieron:</strong> nombres, datos de contacto y números de reservación. Ryanair afirma que no se comprometió información de pago.</li>
+  <li><strong>Qué dijo Ryanair:</strong> "Este incidente ocurrió dentro de los sistemas de APEXX y no afectó los sistemas de TI de Ryanair". La empresa está avisando a todos los afectados y reportó el caso a la autoridad irlandesa de protección de datos.</li>
+  <li><strong>Qué medidas tomó:</strong> suspendió los pagos a través de APEXX hasta que el proveedor confirme que el incidente está resuelto, y desactivó en línea los cambios de nombre, fecha, hora y ruta en las reservaciones afectadas; esos cambios ahora se hacen con servicio a clientes.</li>
+  <li><strong>Qué dijo el proveedor:</strong> APEXX confirmó el incidente, dijo que lo contuvo rápido y que especialistas independientes lo verificaron. No dio más detalles mientras sigue la investigación.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> la cifra aproximada de afectados, el tipo de datos y que la entrada fue por el proveedor. Todo viene de la declaración de Ryanair y de la confirmación de APEXX.</li>
+  <li><strong>No se sabe cómo entraron a APEXX.</strong> Ninguna de las dos empresas ha explicado la falla.</li>
+  <li><strong>No se sabe quién fue.</strong> Nadie se ha atribuido el ataque.</li>
+  <li><strong>No está confirmado el alcance total.</strong> APEXX dice que todavía investiga el impacto. Otros medios reportan que más aerolíneas clientes del mismo proveedor resultaron afectadas; ese dato no viene en las fuentes que revisamos para esta nota.</li>
+  <li><strong>El riesgo que sí advierte Ryanair:</strong> correos, llamadas o mensajes falsos a nombre de la aerolínea que usen los datos reales de la reservación para parecer legítimos.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Tus proveedores guardan datos de tus clientes.</strong> La pasarela de pagos, el sistema de facturación, el CRM, la nómina, la paquetería. Si entran a uno de ellos, los datos expuestos son los de tu gente y el aviso lo tienes que dar tú.</li>
+  <li><strong>El cliente no distingue.</strong> Los titulares dicen "Ryanair", no "APEXX". El golpe a la confianza se lo lleva la marca que el cliente conoce.</li>
+  <li><strong>Los datos "poco sensibles" sirven para estafar.</strong> Con nombre, teléfono y número de reservación o de pedido, un estafador arma un mensaje que cualquiera creería. Pasa igual con un folio de factura o una guía de envío.</li>
+  <li><strong>La responsabilidad sigue siendo tuya.</strong> En México, la ley de protección de datos personales hace responsable a la empresa que recabó los datos aunque los trate un tercero por encargo.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de proveedores con datos tuyos:</strong> quién guarda datos de clientes, empleados o pagos, y qué datos exactamente.</li>
+  <li><strong>Revisa el contrato de los tres más importantes:</strong> que diga en cuánto tiempo te avisan de un incidente y qué medidas de seguridad mantienen.</li>
+  <li><strong>Comparte lo mínimo.</strong> Si el proveedor de pagos no necesita el teléfono o la dirección del cliente, no se los mandes.</li>
+  <li><strong>Ten un plan B.</strong> Ryanair pudo apagar a su proveedor porque tenía otra forma de cobrar. Pregúntate qué pasa si mañana tienes que desconectar tu pasarela o tu sistema de facturación.</li>
+  <li><strong>Deja escrito el aviso a clientes.</strong> Un texto listo que diga qué pasó, qué datos y qué nunca les vas a pedir por correo o teléfono.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información y tiene controles específicos para la relación con proveedores: saber qué información maneja cada uno, ponerlo en el contrato, revisarlo cada cierto tiempo y tener un plan de respuesta cuando el incidente es de un tercero. ISO/IEC 42001 es la norma de gestión de la inteligencia artificial y pide lo mismo para las herramientas de IA que contratas: qué datos les das, dónde se guardan y quién responde si algo sale mal.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: servidores y puertos abiertos, fallas conocidas sin parchar, contraseñas filtradas y correos falsos a nombre de tu dominio. Si después de una filtración en un proveedor aparecen credenciales de tu empresa o alguien empieza a mandar correos haciéndose pasar por ti, lo sabes ese mismo día. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, cuidando qué datos se le dan a cada herramienta y a cada proveedor, para bajar costos y tiempos y subir la utilidad.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/" target="_blank" rel="noopener">BleepingComputer: Ryanair data breach at payment provider impacts 500,000 passengers</a></li>
+  <li><a href="https://www.irishstar.com/news/ireland-news/ryanair-leak-personal-data-breach-37970699" target="_blank" rel="noopener">Irish Star: Personal details of 500,000 Ryanair passengers impacted by data breach (declaración de Ryanair del 11 dic 2026)</a></li>
+</ul>
+`,
+  },
 ];
