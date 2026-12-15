@@ -1561,4 +1561,85 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'nasa-80-agencias-eeuu-hackeadas-ia-falla-microsoft-iis-que-hacer-empresa',
+    title: 'Hackean la NASA y 80 agencias con IA por falla de IIS',
+    h1: 'Hackers con IA entran a la NASA y a cerca de 80 agencias de EE. UU. por la falla de Microsoft IIS. Qué hacer en tu empresa',
+    description:
+      'Dos hackers con IA usaron la falla de Microsoft IIS para entrar a la NASA, Energía y casi 80 agencias de EE. UU. Qué se sabe y qué revisar en tu empresa.',
+    ogTitle: 'Dos hackers con IA entraron a la NASA y a casi 80 agencias de EE. UU. por una falla de Microsoft',
+    ogDescription:
+      'Reuters revisó los registros de los atacantes: la falla de IIS se convirtió en una ola mundial en días. Qué revisar hoy si tienes un servidor Windows.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 5,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'microsoft-parche-urgente-iis-servidores-windows-hackeados-que-hacer.html', titulo: 'Parche urgente de Microsoft: 3,000 servidores hackeados', desc: 'La falla de IIS y el parche que hay que instalar.' },
+      { slug: 'francia-tesoro-ciberataque-falla-microsoft-que-hacer-empresa.html', titulo: 'Hackean el Tesoro de Francia por una falla de Microsoft', desc: 'Otro gobierno que cayó por una falla reciente de Microsoft.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>Reuters publicó el 14 de diciembre de 2026 que una nueva ola de ataques hechos con inteligencia artificial alcanzó a la <strong>NASA, al Departamento de Energía y a la Oficina de Patentes de Estados Unidos</strong>, además de <strong>cerca de 80 dependencias federales, estatales y locales</strong>. Los atacantes aprovecharon la falla recién revelada en <strong>Microsoft IIS</strong>, el software que usan millones de servidores Windows para publicar sitios y servicios en internet. Reuters aclara que no pudo determinar qué tan graves fueron las intrusiones.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Quiénes fueron:</strong> dos hackers. No se ha publicado su identidad ni su país.</li>
+  <li><strong>Cómo se supo:</strong> los atacantes dejaron expuestos en internet, por error, sus propios registros. Los encontraron varias firmas de seguridad, entre ellas SocRadar, Hudson Rock (Israel) e Infrawatch (Reino Unido). Reuters revisó esos datos, que enlistan a las víctimas y muestran paso a paso cómo sus herramientas de IA les ayudaron a entrar.</li>
+  <li><strong>A quién le pegaron:</strong> además de las tres dependencias, la lista incluye al Servicio de Parques Nacionales, al Laboratorio Nacional de Oak Ridge, que hace investigación nuclear y tiene supercomputadoras, y al Sitio de Seguridad Nacional de Nevada. City AM reporta que también hay tribunales federales y que los investigadores cuentan más de 300 posibles víctimas en total.</li>
+  <li><strong>Qué dijeron las dependencias:</strong> la Oficina de Patentes confirmó una "intrusión deliberada" detectada el jueves, con impacto "muy limitado" y sin evidencia de datos sensibles comprometidos. El Departamento de Energía dijo que conoce la falla, que sus equipos evalúan la actividad reportada y que ya aseguraron sus sistemas. La NASA respondió que no comenta reportes específicos.</li>
+  <li><strong>La velocidad:</strong> "La IA está permitiendo que los atacantes operen hasta 100 veces más rápido que antes", dijo a Reuters Huzeyfe Onal, director de SocRadar.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> la lista de víctimas, que la entrada fue por la falla de IIS y que los atacantes usaron IA para automatizar el trabajo. Todo sale de los registros que revisó Reuters y de las firmas de seguridad.</li>
+  <li><strong>No se sabe qué tan profundo entraron.</strong> Reuters no pudo establecer la gravedad. City AM reporta que los registros indican robo de contraseñas y archivos de correo de la NASA; la NASA no lo ha confirmado.</li>
+  <li><strong>No se sabe quiénes son</strong> ni qué buscaban.</li>
+  <li><strong>Sí hay parche.</strong> Microsoft publicó una actualización de emergencia para esta falla. Los que cayeron son servidores que no la tenían instalada cuando pasaron los atacantes.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>Es el mismo servidor.</strong> IIS viene con Windows Server. Si tu ERP, tu portal de clientes, tu facturación o tu intranet corren en un servidor Windows que da a internet, estás en la misma lista de posibles blancos.</li>
+  <li><strong>Ya no hace falta un equipo grande.</strong> Dos personas con herramientas de IA recorrieron cientos de organizaciones en días. Antes eso requería meses y mucha gente.</li>
+  <li><strong>No eligen por tamaño.</strong> Las herramientas barren internet buscando el servidor vulnerable. Una empresa mediana de México sale en el mismo escaneo que una agencia federal.</li>
+  <li><strong>La ventana para parchar se acabó.</strong> Entre que se publica una falla y que la explotan en masa ahora pasan días. "Actualizamos cada trimestre" ya no alcanza.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Pregunta hoy si tienes IIS expuesto a internet.</strong> Tu área de sistemas o tu proveedor debe poder contestarlo en una hora.</li>
+  <li><strong>Instala el parche de emergencia de Microsoft para IIS</strong> en esos servidores, empezando por los que dan a internet.</li>
+  <li><strong>Si el servidor estuvo expuesto sin parche, revísalo como si ya hubieran entrado:</strong> archivos nuevos en las carpetas del sitio, usuarios que nadie creó y conexiones salientes raras.</li>
+  <li><strong>Cambia las contraseñas</strong> de las cuentas que viven en ese servidor y activa el segundo factor en el correo.</li>
+  <li><strong>Saca de internet lo que no tiene por qué estar ahí.</strong> Paneles de administración e intranets van detrás de una VPN.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información. Pide tener inventario de lo que la empresa expone a internet, plazos definidos para instalar parches críticos, revisión de registros y un plan de respuesta a incidentes: justo lo que separa a las organizaciones que parcharon a tiempo de las que salieron en la lista. ISO/IEC 42001 es la norma de gestión de la inteligencia artificial, y este caso muestra por qué importa también del otro lado: la IA ya es una herramienta de trabajo de los atacantes, y una empresa necesita saber qué IA usa, con qué permisos y quién responde por ella.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: servidores y puertos abiertos, fallas conocidas sin parchar como esta de IIS, contraseñas filtradas y correos falsos a nombre de tu dominio. Cuando sale una falla que ya se está explotando, sabes el mismo día si tienes un servidor afectado, antes de que pase el escaneo de los atacantes. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, con permisos limitados y responsables desde el primer día, para bajar costos y tiempos y subir la utilidad.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.huffpost.com/entry/ai-powered-hacks-hit-us-agencies_n_6b1fe21ee4b06df78a811b6d" target="_blank" rel="noopener">Reuters, vía HuffPost: U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows (14 dic 2026)</a></li>
+  <li><a href="https://www.business-standard.com/world-news/nasa-us-energy-and-patent-agencies-hit-by-new-ai-powered-hacking-wave-126121401581_1.html" target="_blank" rel="noopener">Reuters, vía Business Standard: NASA, US energy and patent agencies hit by new AI-powered hacking wave</a></li>
+  <li><a href="https://www.cityam.com/nasa-latest-victim-of-cyber-spree-as-hackers-exploit-microsoft-flaw/" target="_blank" rel="noopener">City AM: Nasa latest victim of cyber spree as hackers exploit Microsoft flaw</a></li>
+</ul>
+`,
+  },
 ];
