@@ -1642,4 +1642,86 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'woolworths-ciberataque-180-millones-ventas-perdidas-que-hacer-empresa',
+    title: 'Woolworths pierde 115 millones de dólares por un hackeo',
+    h1: 'Woolworths pierde 180 millones de dólares australianos en ventas en seis días por un ciberataque. Cuánto te cuesta a ti un día sin sistema',
+    description:
+      'Un ciberataque apagó la tienda en línea de Woolworths: 180 millones australianos en ventas perdidas en seis días. Qué se sabe y qué revisar en tu empresa.',
+    ogTitle: 'Seis días sin tienda en línea: Woolworths pierde 115 millones de dólares en ventas',
+    ogDescription:
+      'El mayor supermercado de Australia apagó su comercio electrónico por un ciberataque y ya puso la cifra. Haz la misma cuenta para tu empresa.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 5,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'ryanair-apexx-proveedor-pagos-hackeo-500-mil-pasajeros-que-hacer-empresa.html', titulo: 'Hackean a un proveedor de Ryanair: 500 mil pasajeros', desc: 'Cuando el golpe entra por un proveedor.' },
+      { slug: 'nestle-hackers-piden-80-millones-dolares-que-hacer-empresa.html', titulo: 'Nestlé: hackers piden 80 millones de dólares', desc: 'Otra empresa de consumo extorsionada con datos robados.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>Woolworths, la cadena de supermercados más grande de Australia, informó a la bolsa de valores de su país que un ciberataque le ha costado <strong>cerca de 180 millones de dólares australianos en ventas</strong> (unos 115 millones de dólares estadounidenses) en solo seis días. Para aislar los sistemas afectados, la empresa apagó su tienda en línea y varios sistemas internos. Las tiendas físicas siguieron abiertas.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Dos incidentes seguidos.</strong> Hace dos semanas Woolworths reveló que unos atacantes accedieron a una base de datos con información de hasta 14 millones de clientes australianos. El 8 de diciembre de 2026 detectó un segundo ataque y sacó de línea su comercio electrónico.</li>
+  <li><strong>La cifra oficial.</strong> En su aviso a la bolsa australiana (ASX), la empresa dijo: "Desde que el segundo incidente comenzó el 8 de diciembre, las ventas del Grupo al 13 de diciembre se han visto afectadas negativamente en aproximadamente 180 millones de dólares", de los cuales unos 140 millones corresponden a su negocio de alimentos en Australia.</li>
+  <li><strong>No fue solo la página.</strong> Según el aviso, el ataque alteró la operación de centros de distribución y de tiendas.</li>
+  <li><strong>Todavía no termina.</strong> Woolworths advierte que "hasta que se restablezcan las operaciones de comercio electrónico y la funcionalidad de los sistemas, se espera un impacto adicional en ventas y utilidades", y no da fecha de regreso.</li>
+  <li><strong>Quién investiga.</strong> La empresa trabaja con la agencia australiana de inteligencia de señales, la oficina nacional de ciberseguridad y especialistas externos.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> las fechas, la cifra de ventas perdidas y que hubo que apagar sistemas. Todo viene del aviso de la empresa a la bolsa.</li>
+  <li><strong>No se sabe cómo entraron</strong> ni cuándo descubrieron la primera intrusión.</li>
+  <li><strong>No se sabe si hubo exigencia de rescate.</strong> Woolworths no lo ha dicho ni ha respondido a la prensa.</li>
+  <li><strong>Sin confirmar:</strong> un ciberdelincuente que usa el nombre KrimCo se atribuyó el ataque en un foro ruso y pide entre 100,000 y 200,000 dólares por un archivo de 90 GB con nombres, correos, teléfonos, fechas de nacimiento y direcciones de más de 10 millones de personas. Lo reporta BleepingComputer; la empresa no lo ha confirmado.</li>
+  <li><strong>No se sabe si los dos incidentes están relacionados.</strong></li>
+  <li><strong>El costo final no está cerrado:</strong> los 180 millones son ventas no realizadas en seis días. Faltan la recuperación, la investigación y los avisos a clientes. Medios australianos reportan que la empresa ya notificó a sus aseguradoras.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>El costo grande no fue el rescate, fue parar.</strong> Los datos robados se ofrecen en 100 a 200 mil dólares. Las ventas perdidas van en 115 millones. Lo caro de un ataque es el tiempo sin operar.</li>
+  <li><strong>Apagar es una decisión de negocio.</strong> Woolworths prefirió desconectar para contener. Eso funciona si alguien sabe qué se apaga, quién lo decide y cómo se sigue vendiendo mientras tanto.</li>
+  <li><strong>La tienda en línea está conectada a todo.</strong> El ataque llegó a centros de distribución y a sistemas de tienda. En una empresa mediana pasa igual: el portal de pedidos, el inventario, la facturación y el almacén comparten red y contraseñas.</li>
+  <li><strong>La cuenta se puede hacer antes.</strong> Divide tus ventas del mes entre los días hábiles: eso cuesta, como mínimo, un día sin sistema de pedidos o de facturación. Con ese número se decide cuánto vale prevenir.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Ponle precio a un día parado.</strong> Ventas diarias, más nómina que se paga sin producir, más penalizaciones por entregas tardías.</li>
+  <li><strong>Escribe el plan manual.</strong> Cómo se levanta un pedido, se factura y se surte si el sistema no está. Una hoja por área.</li>
+  <li><strong>Separa las redes.</strong> Que entrar a la página o a un equipo de oficina no dé paso al almacén, a la producción ni a los respaldos.</li>
+  <li><strong>Prueba un respaldo de verdad.</strong> Restaura el sistema de pedidos en otro equipo y mide cuánto tarda. Ese es tu tiempo real de recuperación.</li>
+  <li><strong>Define quién decide desconectar</strong> y a quién se le avisa: dirección, clientes, proveedores y, si hay datos personales, la autoridad.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información y trata este caso de frente: pide un plan de continuidad del negocio, respaldos probados, redes separadas y un procedimiento de respuesta a incidentes con responsables. Es la diferencia entre perder un día y perder una semana. ISO/IEC 42001 es la norma de gestión de la inteligencia artificial y aplica el mismo criterio a los sistemas con IA que hoy mueven pedidos, inventarios y atención a clientes: saber qué hacen, con qué datos y qué pasa en la operación si se detienen.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: servidores y puertos abiertos, fallas conocidas sin parchar, contraseñas filtradas y correos falsos a nombre de tu dominio. El objetivo es encontrar la puerta abierta antes de que alguien la use, que sale mucho más barato que un día sin vender. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, con un plan para seguir operando si un sistema se cae, para bajar costos y tiempos y subir la utilidad.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/" target="_blank" rel="noopener">BleepingComputer: Woolworths reports $180 million sales loss after cyberattacks (15 dic 2026)</a></li>
+  <li><a href="https://www.itnews.com.au/news/woolworths-takes-initial-180m-hit-from-cyber-attacks-631086" target="_blank" rel="noopener">iTnews: Woolworths takes initial $180m hit from cyber attacks</a></li>
+</ul>
+`,
+  },
 ];
