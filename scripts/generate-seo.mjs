@@ -20,7 +20,8 @@ const BLOCKED_CITY_SLUGS = new Set([
 ]);
 
 const USA_BLOG_SLUG_RE =
-  /(?:^|\/)(?:.*-usa(?:-|\.|$)|.*-estados-unidos|.*-dallas-texas|.*-hispana(?:-|\.|$)|.*-latinas-usa)/i;
+  // "-usa" seguido de "-ia", "-inteligencia", etc. es el verbo ("México ya usa IA"), no el país.
+  /(?:^|\/)(?:.*-usa(?!-(?:ia|inteligencia|chatgpt|claude|gemini|grok|la|el|su)(?:-|\.|$))(?:-|\.|$)|.*-estados-unidos|.*-dallas-texas|.*-hispana(?:-|\.|$)|.*-latinas-usa)/i;
 
 async function loadMexicoCitySlugs() {
   const cities = JSON.parse(await readFile(join(ROOT, 'data/seo-cities.json'), 'utf8'));
@@ -38,6 +39,10 @@ function isBlockedCitySlug(slug) {
 function isNonMexicoBlog(file, html) {
   if (/data-market=["']usa["']/i.test(html)) return true;
   if (/content=["'][^"']*noindex/i.test(html)) return true;
+  // Marcado explicito de Mexico: gana sobre las heuristicas de abajo. Sin esto
+  // se quedaban fuera del sitemap las noticias que mencionan "EE. UU." y los
+  // articulos con el verbo "usa" en el slug ("pymes-mexico-47-usa-ia").
+  if (/data-market=["']mx["']/i.test(html)) return false;
   if (USA_BLOG_SLUG_RE.test(file)) return true;
   const title = extractTitle(html).toLowerCase();
   const desc = extractMeta(html, 'description').toLowerCase();

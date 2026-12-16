@@ -120,7 +120,9 @@ for (const archivo of archivos) {
     return `<!--GHSCRIPT${scripts.length - 1}-->`;
   });
 
-  html = html.replace(/<a\b([^>]*?)href="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/gi, (todo, antes, url, despues, texto) => {
+  // La comilla puede ser doble o simple: la IA que escribe los articulos a
+  // veces arma los enlaces con href='...' y antes se nos escapaban todos.
+  html = html.replace(/<a\b([^>]*?)href=(["'])([^"']+)\2([^>]*)>([\s\S]*?)<\/a>/gi, (todo, antes, q, url, despues, texto) => {
     if (/^(https?:|mailto:|tel:|#|data:|javascript:)/.test(url)) return todo;
     if (existeDestino(archivo, url)) return todo;
 
@@ -128,7 +130,7 @@ for (const archivo of archivos) {
     if (arreglada) {
       corregidos++;
       if (muestraFix.length < 8) muestraFix.push(`${url}  ->  ${arreglada}`);
-      return `<a${antes}href="${arreglada}"${despues}>${texto}</a>`;
+      return `<a${antes}href=${q}${arreglada}${q}${despues}>${texto}</a>`;
     }
     // Sin destino: se queda el texto, se va el enlace.
     desenlazados++;
