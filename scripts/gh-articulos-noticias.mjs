@@ -1724,4 +1724,86 @@ export const ARTICULOS_NOTICIAS = [
 </ul>
 `,
   },
+  {
+    slug: 'redsys-ciberataque-500-mil-tarjetas-pasarela-pagos-que-hacer-empresa',
+    title: 'Hackean Redsys: 500 mil tarjetas expuestas en España',
+    h1: 'Hackean la pasarela de pagos de Redsys: unas 500,000 tarjetas expuestas en pleno Cyber Monday. Qué revisar si tu empresa cobra en línea',
+    description:
+      'Redsys, la procesadora de pagos de la banca española, reconoció un ciberataque que expuso unas 500,000 tarjetas. Qué se sabe y qué revisar en tu empresa.',
+    ogTitle: 'Redsys reconoce un ciberataque: unas 500,000 tarjetas expuestas con número, vencimiento y CVV',
+    ogDescription:
+      'El ataque fue el 30 de noviembre y se hizo público dos semanas después. Lo que le toca revisar a cualquier empresa que cobra con tarjeta por internet.',
+    categoria: 'Ciberseguridad con IA',
+    readTime: 5,
+    hero: HERO,
+    ctaTitle: CTA_TITLE,
+    ctaText: CTA_TEXT,
+    relacionados: [
+      { slug: 'ryanair-apexx-proveedor-pagos-hackeo-500-mil-pasajeros-que-hacer-empresa.html', titulo: 'Hackean a un proveedor de Ryanair: 500 mil pasajeros', desc: 'Otro golpe que entró por el proveedor de pagos.' },
+      { slug: 'woolworths-ciberataque-180-millones-ventas-perdidas-que-hacer-empresa.html', titulo: 'Woolworths pierde 115 millones de dólares por un hackeo', desc: 'Cuánto cuesta un día sin sistema.' },
+      { slug: '../servicios/ciberseguridad-ia.html', titulo: 'Inspector Hacker: ciberseguridad con IA', desc: 'Agentes que vigilan tu empresa todos los días y un reporte mensual que una persona revisa contigo.' },
+    ],
+    contenido: `
+<p>Redsys, la empresa que procesa los pagos con tarjeta de la banca española, reconoció el 14 de diciembre de 2026 que sufrió un ciberataque en su pasarela de comercio electrónico. Según la propia compañía, quedaron expuestos los datos de <strong>unas 500,000 tarjetas</strong> usadas en compras por internet el 30 de noviembre, en pleno Cyber Monday.</p>
+
+<h2>Qué pasó</h2>
+
+<ul>
+  <li><strong>Quién es Redsys.</strong> No es un banco: es la empresa, propiedad de las entidades financieras, que conecta bancos, comercios y tarjetahabientes en España. Según su sitio, la usan 1.6 millones de comercios.</li>
+  <li><strong>Qué se llevaron.</strong> Redsys describe el incidente como una "posible extracción no autorizada de información". Reconoce que quedaron expuestos el número completo de la tarjeta, la fecha de vencimiento y el código de seguridad (CVV).</li>
+  <li><strong>A quién le tocó.</strong> A quienes teclearon a mano los datos de su tarjeta en una tienda en línea. La empresa dice que no afectó los pagos en terminales físicas, las transferencias con Bizum ni las compras con tarjetas previamente guardadas.</li>
+  <li><strong>La cifra oficial.</strong> Unas 500,000 tarjetas, el 0.34% de las que operan en la plataforma.</li>
+  <li><strong>Dos semanas sin aviso público.</strong> Redsys dice que detectó y neutralizó el ataque el mismo 30 de noviembre, pero lo hizo público hasta el 14 de diciembre. Se ampara en la norma europea de protección de datos, que permite no avisar a los afectados cuando las medidas tomadas hacen improbable un riesgo alto. Sí informó a las autoridades.</li>
+</ul>
+
+<h2>Qué se sabe y qué no</h2>
+
+<ul>
+  <li><strong>Se sabe:</strong> la fecha, el tipo de datos expuestos y la cifra que da la empresa. Todo viene de su comunicado y de sus respuestas a la prensa.</li>
+  <li><strong>No se sabe cómo entraron.</strong> No ha trascendido el mecanismo que usaron los atacantes.</li>
+  <li><strong>La cifra real está en disputa.</strong> Fuentes bancarias citadas por El Confidencial hablan de entre dos y tres millones de tarjetas. Redsys sostiene que son unas 500,000. No hay confirmación oficial de la cifra más alta.</li>
+  <li><strong>Los nombres, sin aclarar.</strong> Algunos medios reportan que también se expusieron nombres de titulares. Consultada por Xataka, Redsys lo niega.</li>
+  <li><strong>Fraude:</strong> Redsys afirma que no ha identificado operaciones fraudulentas consumadas. El Confidencial señala que los bancos han bloqueado intentos de pago fraudulentos por entre 200 y 300 millones de euros; esa cifra tampoco está confirmada por la empresa.</li>
+</ul>
+
+<h2>Por qué le importa a una empresa mexicana</h2>
+
+<ul>
+  <li><strong>El golpe entró por el proveedor de pagos, no por la tienda.</strong> Ningún comercio hizo nada mal y aun así las tarjetas de sus clientes quedaron expuestas. Si cobras en línea, tu seguridad incluye la de tu pasarela.</li>
+  <li><strong>Con número, vencimiento y CVV se puede intentar comprar.</strong> La aprobación del pago en la app del banco frena la mayoría de los intentos, pero no aplica en todos los comercios ni en todos los países.</li>
+  <li><strong>El cliente le reclama a quien le vendió.</strong> Cuando llega el cargo no reconocido, la llamada es a tu empresa, y los contracargos los absorbe el comercio.</li>
+  <li><strong>El silencio también cuesta.</strong> Dos semanas entre el ataque y el aviso público son hoy parte de la noticia. Decidir qué se comunica, a quién y cuándo se hace antes del incidente, no durante.</li>
+</ul>
+
+<h2>Qué hacer esta semana</h2>
+
+<ol>
+  <li><strong>Haz la lista de quién toca los datos de pago de tus clientes:</strong> pasarela, banco adquirente, plataforma de la tienda, complementos y scripts de terceros en la página de cobro.</li>
+  <li><strong>Pregunta por escrito a tu pasarela</strong> en cuánto tiempo te avisa si sufre un incidente y qué dice tu contrato sobre eso.</li>
+  <li><strong>Activa la autenticación reforzada (3D Secure)</strong> en todos los cobros en línea y revisa las reglas antifraude.</li>
+  <li><strong>No guardes datos de tarjeta en tus sistemas.</strong> Ni en hojas de cálculo, ni en correos, ni en capturas de WhatsApp. Que el dato viva solo con la procesadora.</li>
+  <li><strong>Revisa los contracargos de las últimas semanas</strong> y define quién contesta a clientes y con qué mensaje si tu proveedor reporta una brecha.</li>
+</ol>
+
+<h2>Por qué importan ISO/IEC 42001 e ISO 27001</h2>
+
+<p>ISO 27001 es la norma de seguridad de la información y trata este caso de frente: pide evaluar a los proveedores que manejan tus datos, dejar en contrato sus obligaciones de seguridad y de aviso, y tener un procedimiento de respuesta a incidentes con responsables y tiempos. ISO/IEC 42001 es la norma de gestión de la inteligencia artificial y aplica el mismo criterio a los sistemas con IA que hoy cobran, detectan fraude y atienden clientes: saber qué hacen, con qué datos y quién responde si fallan.</p>
+
+<p>En GH Specialist trabajamos con ese criterio, respaldado por la formación de Pedro Díaz en ambas normas.</p>
+
+<h2>Cómo lo resolvemos en GH Specialist</h2>
+
+<p><a href="../servicios/ciberseguridad-ia.html">Inspector Hacker</a> vigila todos los días lo que tu empresa tiene expuesto a internet, con accesos de solo lectura: servidores y puertos abiertos, fallas conocidas sin parchar, contraseñas filtradas y correos falsos a nombre de tu dominio. Cada mes una persona revisa contigo el reporte: una hoja para Dirección en español llano y otra técnica para tu equipo o tu proveedor. Es vigilancia continua, no un pentest. El arranque cuesta $2,000 USD una sola vez y los planes mensuales empiezan en $900 USD.</p>
+
+<p>Y en <a href="../servicios/capacitaciones-ia-empresas.html">la consultoría de IA para empresas</a> desarrollamos e implementamos procesos nuevos con IA en cada departamento, incluido el de cobranza, para bajar costos y tiempos y subir la utilidad.</p>
+
+<h2>Fuentes</h2>
+
+<ul>
+  <li><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/" target="_blank" rel="noopener">BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed</a></li>
+  <li><a href="https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana" target="_blank" rel="noopener">Xataka: Redsys confirma un ciberataque: unas 500,000 tarjetas bancarias potencialmente afectadas en España (15 dic 2026)</a></li>
+  <li><a href="https://www.vozpopuli.com/actualidad/redsys-reconoce-un-ciberataque-a-500000-tarjetas-de-credito-ocurrido-el-cyber-monday.html" target="_blank" rel="noopener">Vozpópuli: Redsys reconoce un ciberataque a 500.000 tarjetas de crédito ocurrido el Cyber Monday (15 dic 2026)</a></li>
+</ul>
+`,
+  },
 ];
